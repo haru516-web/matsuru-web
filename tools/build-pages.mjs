@@ -100,12 +100,11 @@ ${header('')}
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">${esc(t.hero.lead)}</p>
 <div class="hero-cta">${cta()}<p class="cta-note" data-cta-note>${esc(t.cta.soonNote)}</p></div>
+<ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
 <div class="aurora" aria-hidden="true"></div>
-<div class="chip chip-a glass" aria-hidden="true"><i></i>ホームに追加</div>
-<div class="chip chip-b glass" aria-hidden="true"><b>9:16</b>カードで共有</div>
-<div class="chip chip-c glass" aria-hidden="true"><i></i>推して何日目</div>
+
 ${phone('img/previews/letter-hero.webp', t.hero.phoneAlt, 'phone-back', false)}
 ${phone('img/previews/gothic-hero.webp', t.hero.phoneAlt, 'phone-front', false)}
 </div>

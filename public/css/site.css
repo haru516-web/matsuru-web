@@ -403,3 +403,29 @@ html { overflow-x: clip; } main { overflow-x: clip; } .showcase { overflow: visi
 .sc-nav { grid-column: 3; grid-row: 1 / span 2; align-self: center; }
 .sc-name { white-space: nowrap; }
 @media (max-width: 879px) { .sc-count b { font-size: 34px; } .sc-name { font-size: 20px; } .showcase-info { column-gap: 12px; } .sc-chips { flex-wrap: wrap; } }
+
+.hero-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 26px 0 0; }
+.hero-chips li { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; font: 500 14px/1 var(--serif-ja); letter-spacing: .06em; color: var(--ink); }
+.hero-chips i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.hero-chips b { font: 600 15px/1 var(--serif-en); }
+
+/* ===== v5: 文字の太さと濃さ（明朝の細い線が背景に負けないように） ===== */
+:root { --sub: #34302b; }
+@media (prefers-color-scheme: dark) { :root { --sub: #e4ddd4; } }
+body { font-weight: 500; }
+.eyebrow { font: italic 600 16px/1.4 var(--serif-en2); color: #8a2f18; }
+.value-en { font: italic 600 17px/1 var(--serif-en2); color: #8a2f18; }
+@media (prefers-color-scheme: dark) { .eyebrow, .value-en { color: #ffb89c; } }
+.value p:last-child, .safe-list p, .faq details p, .plan, .section-lead, .hero-lead { color: var(--sub); font-weight: 500; }
+.safe-list h3, .value h3, .faq summary, .sc-name { font-weight: 600; }
+.site-nav a { color: var(--ink); font-weight: 500; }
+.cta-note, .footer-note, .footer-tag, .faq-more { font-size: 14px; color: var(--sub); }
+.footer-links a, .legal-links a { color: var(--ink); }
+.design-en, .sc-en { color: var(--sub); font-weight: 600; }
+.value-no { opacity: .14; }
+@media (prefers-color-scheme: dark) { .value-no { opacity: .2; } }
+.hero-chips li, .toggle button { font-weight: 600; }
+.toggle button { color: var(--ink); }
+.toggle button[aria-pressed="true"] { color: var(--btn-ink); }
+.legal-card p, .legal-card li, .legal-card td, .legal-card th { color: var(--ink); font-weight: 400; }
+.legal-card .meta, .legal-card .note { color: var(--sub); }
