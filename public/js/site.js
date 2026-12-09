@@ -93,16 +93,15 @@
     });
   }
 
-  // ----- ショーケース：スクロールで1台ずつ切り替わる -----
+  // ----- ショーケース：ドット・矢印・スワイプで切り替え。操作するまでは、ゆっくり自動で進む -----
   var sc = doc.querySelector('.showcase');
   if (sc) {
-    var track = sc.querySelector('.showcase-track'), sticky = sc.querySelector('.showcase-sticky'), info = sc.querySelector('.showcase-info');
-    var phones = sc.querySelectorAll('.sc-phone'), chips = sc.querySelectorAll('[data-go]'), n = phones.length, cur = -1;
-    var names = [], ens = [];
+    var sticky = sc.querySelector('.showcase-sticky'), info = sc.querySelector('.showcase-info'), stage = sc.querySelector('.showcase-stage');
+    var phones = sc.querySelectorAll('.sc-phone'), chips = sc.querySelectorAll('[data-go]'), n = phones.length, cur = -1, auto = true, visible = false;
+    var names = [], enList = ['Gothic','Street','Ruby','Scrapbook','Bloom','Graffiti','Concrete','Letter'];
     sc.querySelectorAll('.sc-phone img').forEach(function (im) { names.push(im.alt.replace('のホーム画面の見本', '')); });
-    var enList = ["Gothic","Street","Ruby","Scrapbook","Bloom","Graffiti","Concrete","Letter"];
     function setActive(i) {
-      if (i === cur) return; cur = i;
+      i = (i + n) % n; if (i === cur) return; cur = i;
       phones.forEach(function (p, k) { p.classList.toggle('on', k === i); p.classList.toggle('before', k < i); });
       chips.forEach(function (c, k) { if (k === i) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
       sticky.style.setProperty('--tint', phones[i].getAttribute('data-tint'));
@@ -114,18 +113,18 @@
         info.classList.remove('fade');
       }, 150);
     }
-    function track_() {
-      var r = track.getBoundingClientRect(), total = r.height - innerHeight;
-      var p = total > 0 ? Math.min(0.9999, Math.max(0, -r.top / total)) : 0;
-      setActive(Math.min(n - 1, Math.floor(p * n)));
-    }
-    addEventListener('scroll', track_, { passive: true }); addEventListener('resize', track_); track_();
-    chips.forEach(function (c) {
-      c.addEventListener('click', function () {
-        var k = +c.getAttribute('data-go'), total = track.offsetHeight - innerHeight;
-        scrollTo({ top: track.getBoundingClientRect().top + scrollY + ((k + 0.5) / n) * total, behavior: calm ? 'auto' : 'smooth' });
-      });
-    });
+    function user(i) { auto = false; setActive(i); }
+    chips.forEach(function (c) { c.addEventListener('click', function () { user(+c.getAttribute('data-go')); }); });
+    sc.querySelectorAll('[data-step]').forEach(function (a) { a.addEventListener('click', function () { user(cur + (+a.getAttribute('data-step'))); }); });
+    sc.querySelectorAll('.toggle button').forEach(function (t) { t.addEventListener('click', function () { auto = false; }); });
+    // スワイプ・ドラッグ
+    var x0 = null;
+    stage.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
+    addEventListener('pointerup', function (e) { if (x0 === null) return; var d = e.clientX - x0; x0 = null; if (Math.abs(d) > 40) user(cur + (d < 0 ? 1 : -1)); });
+    sc.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') user(cur + 1); if (e.key === 'ArrowLeft') user(cur - 1); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: 0.4 }).observe(sticky);
+    setInterval(function () { if (auto && visible && !doc.hidden) setActive(cur + 1); }, 3800);
+    setActive(0);
   }
   // カーソルに追従する光
   if (!calm && matchMedia('(hover: hover)').matches) {

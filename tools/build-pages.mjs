@@ -135,6 +135,7 @@ ${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${
 <p class="sc-count"><b data-sc-no>01</b><span> / 0${d.items.length}</span></p>
 <p class="sc-name" data-sc-name>${esc(d.items[0].name)}</p><p class="sc-en" data-sc-en>${esc(d.items[0].en)}</p>
 <div class="toggle" role="group" aria-label="${esc(d.toggleLabel)}">${d.modes.map((m, i) => `<button type="button" data-mode="${m.key}" aria-pressed="${i === 0}">${esc(m.label)}</button>`).join('')}</div>
+<div class="sc-nav"><button type="button" class="sc-arrow" data-step="-1" aria-label="前のデザイン">←</button><button type="button" class="sc-arrow" data-step="1" aria-label="次のデザイン">→</button></div>
 <ul class="sc-chips" aria-label="${esc(d.title)}">${d.items.map((i, k) => `<li><button type="button" data-go="${k}" aria-label="${esc(i.name)}" ${k === 0 ? 'aria-current="true"' : ''} style="--c:${TINT[i.key]}"></button></li>`).join('')}</ul>
 </div>
 </div>
