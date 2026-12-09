@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://matsuru.example/</loc></url>
-  <url><loc>https://matsuru.example/legal/terms.html</loc></url>
-  <url><loc>https://matsuru.example/legal/privacy.html</loc></url>
-  <url><loc>https://matsuru.example/legal/tokushoho.html</loc></url>
-  <url><loc>https://matsuru.example/legal/support.html</loc></url>
+  <url><loc>https://haru516-web.github.io/matsuru-web/</loc></url>
+  <url><loc>https://haru516-web.github.io/matsuru-web/legal/terms.html</loc></url>
+  <url><loc>https://haru516-web.github.io/matsuru-web/legal/privacy.html</loc></url>
+  <url><loc>https://haru516-web.github.io/matsuru-web/legal/tokushoho.html</loc></url>
+  <url><loc>https://haru516-web.github.io/matsuru-web/legal/support.html</loc></url>
 </urlset>

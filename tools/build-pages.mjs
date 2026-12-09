@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p) => path.join(R, 'public', ...p);
-const SITE_URL = process.env.SITE_URL || 'https://matsuru.example'; // 公開時にドメインを差し替える
+const SITE_URL = process.env.SITE_URL || 'https://haru516-web.github.io/matsuru-web'; // 公開時にドメインを差し替える
 const t = JSON.parse(readFileSync(path.join(R, 'content', 'ja.json'), 'utf8'));
 const TINT = {"gothic":"#6a5aa8","street":"#ff4d6d","ruby":"#c2234d","scrapbook":"#8fbce6","bloom":"#c8a2ec","graffiti":"#ff3b30","concrete":"#7f93b3","letter":"#86b6ea"};
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
