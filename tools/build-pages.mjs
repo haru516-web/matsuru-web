@@ -71,7 +71,7 @@ function indexPage() {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.items.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
   return `<!DOCTYPE html>
 <html lang="ja">
-${head({ root: '', title: t.site.title, description: t.site.description, canonical: '/', extra: `<script>(function(){try{var r=false;if(/[?&]splash/.test(location.search)||(!r&&!sessionStorage.getItem('matsuru-splash')))document.documentElement.classList.add('splash-on');}catch(e){}document.documentElement.classList.add('js');})();</script>
+${head({ root: '', title: t.site.title, description: t.site.description, canonical: '/', extra: `<script>(function(){try{var nv=performance.getEntriesByType('navigation')[0];if(nv&&nv.type==='reload'){history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);addEventListener('load',function(){scrollTo(0,0);setTimeout(function(){scrollTo(0,0)},60)});}}catch(e){}try{var r=false;if(/[?&]splash/.test(location.search)||(!r&&!sessionStorage.getItem('matsuru-splash')))document.documentElement.classList.add('splash-on');}catch(e){}document.documentElement.classList.add('js');})();</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` })}
 <body class="home">
@@ -103,7 +103,9 @@ ${header('')}
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
+<div class="rays" aria-hidden="true"></div>
 <div class="aurora" aria-hidden="true"></div>
+<div class="orbit orbit-1" aria-hidden="true"></div><div class="orbit orbit-2" aria-hidden="true"></div>
 
 ${phone('img/previews/letter-hero.webp', t.hero.phoneAlt, 'phone-back', false)}
 ${phone('img/previews/gothic-hero.webp', t.hero.phoneAlt, 'phone-front', false)}
@@ -114,6 +116,10 @@ ${phone('img/previews/gothic-hero.webp', t.hero.phoneAlt, 'phone-front', false)}
 <div class="marquee-row"><span>Record &nbsp;·&nbsp; Display &nbsp;·&nbsp; Look back &nbsp;·&nbsp; Record &nbsp;·&nbsp; Display &nbsp;·&nbsp; Look back &nbsp;·&nbsp; </span><span>Record &nbsp;·&nbsp; Display &nbsp;·&nbsp; Look back &nbsp;·&nbsp; Record &nbsp;·&nbsp; Display &nbsp;·&nbsp; Look back &nbsp;·&nbsp; </span></div>
 <div class="marquee-row rev"><span>推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; </span><span>推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; 推しを、祀る。 &nbsp;◦&nbsp; </span></div>
 </div>
+
+<section class="statement" aria-label="matsuru">
+<p class="statement-text" data-scrub>${esc(t.statement)}</p>
+</section>
 
 <section class="section values" id="${v.id}" aria-labelledby="values-title">
 <div class="section-head reveal"><p class="eyebrow">${esc(v.eyebrow)}</p><h2 id="values-title">${esc(v.title)}</h2></div>
@@ -128,7 +134,7 @@ ${v.items.map(i => `<li class="value reveal glass" data-glare style="--i:${v.ite
 <div class="showcase-tint" aria-hidden="true"></div>
 <div class="showcase-head"><p class="eyebrow">${esc(d.eyebrow)}</p><h2 id="designs-title">${esc(d.title)}</h2><p class="section-lead">${esc(d.lead)}</p></div>
 <div class="showcase-stage" aria-hidden="false">
-${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${k}" data-tint="${TINT[i.key]}"><div class="phone"><div class="phone-screen"><img data-design="${i.key}" src="img/previews/${i.key}-hero.webp" width="640" height="1219" alt="${esc(i.name + d.altSuffix)}" ${k === 0 ? '' : 'loading="lazy" '}decoding="async"></div></div></div>`).join('')}
+${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${k}" data-tint="${TINT[i.key]}"><div class="phone"><div class="phone-screen"><img data-design="${i.key}" src="img/previews/${i.key}-hero.webp" width="640" height="1219" alt="${esc(i.name + d.altSuffix)}" decoding="async"></div></div></div>`).join('')}
 </div>
 <div class="showcase-info glass">
 <p class="sc-count"><b data-sc-no>01</b><span> / 0${d.items.length}</span></p>
@@ -158,7 +164,8 @@ ${t.faq.items.map(i => `<details class="reveal glass"><summary>${esc(i.q)}</summ
 </section>
 
 <section class="closing reveal" aria-label="${esc(t.cta.badge)}">
-<img class="mark mark-large" src="img/brand/mark.webp" width="240" height="116" alt="" loading="lazy">
+<button class="altar" type="button" aria-label="${esc(t.altar.aria)}"><span class="altar-ring" aria-hidden="true"></span><img class="mark mark-large" src="img/brand/mark.webp" width="240" height="116" alt=""></button>
+<p class="altar-hint" aria-live="polite" data-altar-hint>${esc(t.altar.hint)}</p>
 <p class="closing-title">${esc(t.site.tagline)}</p>
 <div class="hero-cta">${cta()}<p class="cta-note" data-cta-note>${esc(t.cta.soonNote)}</p></div>
 </section>
@@ -166,6 +173,8 @@ ${t.faq.items.map(i => `<details class="reveal glass"><summary>${esc(i.q)}</summ
 ${footer('')}
 <script src="js/config.js"></script>
 <script src="js/site.js" defer></script>
+<script src="js/gl.js"></script>
+<script src="js/fx.js"></script>
 </body>
 </html>
 `;

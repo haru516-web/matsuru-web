@@ -26,12 +26,53 @@
     });
   });
 
+  // カードの現れ方：種類を大量に用意し、毎回ランダムに組み合わせる（隣り合う同じ動きは避ける）
+  (function () {
+    var ALL = ['rise','flip','drop','pop','zoom','left','right','unfold','spin','curtain','blinds','swing','tumble','squash','bounce','glitch','jelly','arc'];
+    var plan = [
+      ['.hero-chips li', ['jelly','bounce','pop','squash'], true],
+      ['.value-list .reveal', ALL, false, true],
+      ['.safe-list .reveal', ALL, false, true],
+      ['.faq-list .reveal', ['left','right','curtain','swing','glitch','arc','tumble','blinds'], false],
+      ['.plan', ['unfold','curtain','blinds','jelly'], false],
+      ['.faq-more', ['rise','glitch'], false],
+      ['.closing', ['zoom','pop','jelly'], false]
+    ];
+    plan.forEach(function (p) {
+      var prev = '';
+      doc.querySelectorAll(p[0]).forEach(function (el, i) {
+        if (p[2]) el.classList.add('reveal');
+        var v; do { v = p[1][Math.floor(Math.random() * p[1].length)]; } while (v === prev && p[1].length > 1); prev = v;
+        el.setAttribute('data-fx', v); el.style.setProperty('--i', i);
+        if (p[3]) { el.setAttribute('data-par', i % 2 ? '-1' : '1'); }
+      });
+    });
+  })();
+  // 文字のシャッフル（小見出し）
+  function scramble(el) {
+    if (!el || el.__s) return; el.__s = 1; var fin = el.textContent, set = 'あいうえおかきくけこさしすせそ◦·+', t0 = performance.now(), D = 700;
+    (function step(now) {
+      var p = Math.min(1, (now - t0) / D), out = '';
+      for (var i = 0; i < fin.length; i++) out += (i / fin.length < p || fin[i] === ' ') ? fin[i] : set[Math.floor(Math.random() * set.length)];
+      el.textContent = out; if (p < 1) requestAnimationFrame(step); else el.textContent = fin;
+    })(t0);
+  }
+  // スクロールに合わせて、カードがゆるく上下にずれる（奥行き）
+  var par = doc.querySelectorAll('[data-par]'), pt = false;
+  function parallax() {
+    pt = false; var vh = innerHeight;
+    par.forEach(function (el) {
+      if (!el.classList.contains('in')) return; var r = el.getBoundingClientRect(); if (r.bottom < -100 || r.top > vh + 100) return;
+      var c = (r.top + r.height / 2 - vh / 2) / vh; el.style.setProperty('--py', (c * 46 * (+el.getAttribute('data-par'))).toFixed(1));
+    });
+  }
+  addEventListener('scroll', function () { if (!pt) { pt = true; requestAnimationFrame(parallax); } }, { passive: true });
   // ふわっと現れる
   var items = doc.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !false) {
     doc.documentElement.classList.add('reveal-on');
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      es.forEach(function (e) { if (e.isIntersecting) { var t = e.target; t.classList.add('in'); io.unobserve(t); var fx = t.getAttribute('data-fx'); if (t.classList.contains('section-head')) scramble(t.querySelector('.eyebrow')); if (window.matsuruBurst && /^(pop|drop|flip|bounce|jelly|spin|squash)$/.test(fx)) setTimeout(function () { var r = t.getBoundingClientRect(); window.matsuruBurst(r.left + r.width / 2, r.top + 8, '#ffb199', 12); }, 380); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     items.forEach(function (el) { io.observe(el); });
   }
@@ -93,38 +134,67 @@
     });
   }
 
-  // ----- ショーケース：ドット・矢印・スワイプで切り替え。操作するまでは、ゆっくり自動で進む -----
+  // ----- ショーケース：最初は高速でいろんな見せ方 → 触れたら、ゆっくりの切り替えに -----
   var sc = doc.querySelector('.showcase');
   if (sc) {
     var sticky = sc.querySelector('.showcase-sticky'), info = sc.querySelector('.showcase-info'), stage = sc.querySelector('.showcase-stage');
-    var phones = sc.querySelectorAll('.sc-phone'), chips = sc.querySelectorAll('[data-go]'), n = phones.length, cur = -1, auto = true, visible = false;
+    var phones = sc.querySelectorAll('.sc-phone'), chips = sc.querySelectorAll('[data-go]'), n = phones.length, cur = -1, visible = false;
+    var mode = 'idle'; // idle → fast（最初の高速）→ slow（触れた後。ゆっくり自動）→ manual（自分で操作）
     var names = [], enList = ['Gothic','Street','Ruby','Scrapbook','Bloom','Graffiti','Concrete','Letter'];
+    var patterns = ['p-ring', 'p-fan', 'p-flip', 'p-stack', 'p-cover'], pi = 0, steps = 0;
     sc.querySelectorAll('.sc-phone img').forEach(function (im) { names.push(im.alt.replace('のホーム画面の見本', '')); });
+    function setPattern(p) { patterns.forEach(function (x) { stage.classList.remove(x); }); stage.classList.add(p); }
     function setActive(i) {
-      i = (i + n) % n; if (i === cur) return; cur = i;
-      phones.forEach(function (p, k) { p.classList.toggle('on', k === i); p.classList.toggle('before', k < i); });
+      i = (i + n) % n; if (i === cur) return; if (cur !== -1 && window.matsuruHaptic && mode !== 'fast') window.matsuruHaptic(6); cur = i;
+      phones.forEach(function (p, k) { p.classList.toggle('on', k === i); var o = k - i; if (o > n / 2) o -= n; if (o < -n / 2) o += n; p.style.setProperty('--o', o); p.style.setProperty('--a', Math.abs(o)); });
       chips.forEach(function (c, k) { if (k === i) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
       sticky.style.setProperty('--tint', phones[i].getAttribute('data-tint'));
+      if (window.matsuruBurst && visible) { var sr = stage.getBoundingClientRect(); window.matsuruBurst(sr.left + sr.width / 2, sr.top + sr.height / 2, phones[i].getAttribute('data-tint'), mode === 'fast' ? 26 : 46); }
       info.classList.add('fade');
       setTimeout(function () {
         info.querySelector('[data-sc-no]').textContent = ('0' + (i + 1)).slice(-2);
         info.querySelector('[data-sc-name]').textContent = names[i];
         info.querySelector('[data-sc-en]').textContent = enList[i];
         info.classList.remove('fade');
-      }, 150);
+      }, mode === 'fast' ? 60 : 150);
     }
-    function user(i) { auto = false; setActive(i); }
+    function settle() { // 高速をやめて、ゆっくりの見せ方へ
+      if (mode !== 'fast') return; mode = 'slow'; sc.classList.remove('fast'); setPattern('p-cover');
+    }
+    function user(i) { if (mode === 'fast') settle(); mode = 'manual'; setActive(i); }
     chips.forEach(function (c) { c.addEventListener('click', function () { user(+c.getAttribute('data-go')); }); });
     sc.querySelectorAll('[data-step]').forEach(function (a) { a.addEventListener('click', function () { user(cur + (+a.getAttribute('data-step'))); }); });
-    sc.querySelectorAll('.toggle button').forEach(function (t) { t.addEventListener('click', function () { auto = false; }); });
-    // スワイプ・ドラッグ
+    sc.querySelectorAll('.toggle button').forEach(function (t) { t.addEventListener('click', function () { if (mode === 'fast') settle(); }); });
+    // 触れる・マウスを乗せる・キー操作 で、高速を止める
+    var wasFast = false;
+    sticky.addEventListener('pointerdown', function () { wasFast = mode === 'fast'; settle(); });
+    sticky.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') settle(); });
+    sc.addEventListener('keydown', function (e) { settle(); if (e.key === 'ArrowRight') user(cur + 1); if (e.key === 'ArrowLeft') user(cur - 1); });
     var x0 = null;
     stage.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
-    addEventListener('pointerup', function (e) { if (x0 === null) return; var d = e.clientX - x0; x0 = null; if (Math.abs(d) > 40) user(cur + (d < 0 ? 1 : -1)); });
-    sc.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') user(cur + 1); if (e.key === 'ArrowLeft') user(cur - 1); });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: 0.4 }).observe(sticky);
-    setInterval(function () { if (auto && visible && !doc.hidden) setActive(cur + 1); }, 3800);
-    setActive(0);
+    addEventListener('pointerup', function (e) {
+      if (x0 === null) return; var d = e.clientX - x0; x0 = null;
+      if (Math.abs(d) > 40) { user(cur + (d < 0 ? 1 : -1)); window.matsuruHaptic && window.matsuruHaptic(10); }
+      else if (!wasFast && e.target.closest && e.target.closest('.sc-phone.on')) { var bs = sc.querySelectorAll('.toggle button'); var nb = bs[0].getAttribute('aria-pressed') === 'true' ? bs[1] : bs[0]; nb.click(); window.matsuruHaptic && window.matsuruHaptic(8); }
+      wasFast = false;
+    });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      if (visible && mode === 'idle') { mode = 'fast'; sc.classList.add('fast'); setPattern(patterns[0]); tick(); }
+    }, { threshold: 0.45 }).observe(sticky);
+    function tick() {
+      setTimeout(function () {
+        if (!visible || doc.hidden) { tick(); return; }
+        if (mode === 'fast') {
+          steps++; if (steps % 2 === 0) { pi = (pi + 1) % patterns.length; setPattern(patterns[pi]); }
+          setActive(cur + 1);
+          if (steps >= 20) settle(); // 触れられなくても、2周ほどで落ち着く
+        } else if (mode === 'slow') { setActive(cur + 1); }
+        tick();
+      }, mode === 'fast' ? 520 : 3800);
+    }
+    setPattern('p-cover'); setActive(0);
+    if (!('IntersectionObserver' in window)) tick();
   }
   // カーソルに追従する光
   if (!calm && matchMedia('(hover: hover)').matches) {
