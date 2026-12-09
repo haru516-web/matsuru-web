@@ -1,0 +1,1277 @@
+{
+  "assets": [
+    {
+      "file": "shared/cheki-white-tall.png",
+      "width": 1200,
+      "height": 2182,
+      "transparent": true,
+      "usage": "G 白いチェキの枠。縦長で下の余白が広い（外形の幅:高さ ≈ 0.55:1）。写真部分は透明。紙の微かな質感と影",
+      "window": {
+        "x": 0.079167,
+        "y": 0.078368,
+        "w": 0.840833,
+        "h": 0.700733
+      },
+      "prompt": "Ultra precise straight-on flat scan of a real pristine white instant photo paper frame cutout. Tall outer physical frame width-to-height ratio 0.55:1. Entire frame visible centered with minimal generous transparent padding. Thin even sides about 5% of frame width on each side, 6% of height above the aperture, about 22% below it. Subtle realistic white matte paper tooth, subtly rounded outer corners, slight shadow. Exactly rectangular and square aligned, no tilt. Actual alpha must be 0 throughout the rectangular photo window and exterior. No photo, no inner paper, text, logos, or checkerboard."
+    },
+    {
+      "file": "shared/cheki-white.png",
+      "width": 1200,
+      "height": 1538,
+      "transparent": true,
+      "usage": "H 白いチェキの枠。一般的な比（≈ 0.78:1）。写真部分は透明",
+      "window": {
+        "x": 0.083333,
+        "y": 0.085176,
+        "w": 0.834167,
+        "h": 0.711313
+      },
+      "prompt": "Ultra precise straight-on flat scan of a real pristine white instant photo paper frame cutout. Outer physical frame width-to-height ratio 0.78:1. Entire frame centered. Thin even sides about 5% of frame width on each side, 6% of height above the aperture, about 15% below it. Subtle realistic white matte paper tooth, subtly rounded outer corners, slight shadow. Exactly rectangular and square aligned, no tilt. Actual alpha must be 0 throughout the rectangular photo window and exterior. No photo, no inner paper, text, logos, or checkerboard."
+    },
+    {
+      "file": "shared/cheki-ivory-tall.png",
+      "width": 1200,
+      "height": 2182,
+      "transparent": true,
+      "usage": "G 上の tall の生成り色版（gothic、concrete 用）",
+      "window": {
+        "x": 0.0825,
+        "y": 0.077452,
+        "w": 0.834167,
+        "h": 0.676902
+      },
+      "prompt": "Ultra precise straight-on flat scan of a real pristine warm ivory instant photo paper frame cutout. Tall outer physical frame width-to-height ratio 0.55:1. Entire frame centered. Thin even sides about 5% of frame width on each side, 6% of height above the aperture, about 22% below it. Subtle fine ivory paper tooth, subtly rounded outer corners, slight shadow. Exactly rectangular and square aligned, no tilt. Actual alpha must be 0 throughout the rectangular photo window and exterior. No photo, no inner paper, text, logos, or checkerboard."
+    },
+    {
+      "file": "shared/cheki-ivory.png",
+      "width": 1200,
+      "height": 1538,
+      "transparent": true,
+      "usage": "H 生成り色の一般的な比",
+      "window": {
+        "x": 0.08,
+        "y": 0.076723,
+        "w": 0.838333,
+        "h": 0.719766
+      },
+      "prompt": "Ultra precise straight-on flat scan of a real pristine warm ivory instant photo paper frame cutout. Outer physical frame width-to-height ratio 0.78:1. Entire frame centered. Thin even sides about 5% of frame width on each side, 6% of height above the aperture, about 15% below it. Subtle fine ivory paper tooth, subtly rounded outer corners, slight shadow. Exactly rectangular and square aligned, no tilt. Actual alpha must be 0 throughout the rectangular photo window and exterior. No photo, no inner paper, text, logos, or checkerboard."
+    },
+    {
+      "file": "shared/paper-grain.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G/H 無彩色に近い、ごく薄い紙の目（texture）",
+      "prompt": "Square seamless tile texture of very pale near-neutral white matte paper. Perfectly flat orthogonal scan, evenly lit, subtle low-contrast tiny natural fine fibers, no visible fold, no vignette, no objects, macro repeatable with clean matching opposite edges. Full bleed. No lettering, figures or branding."
+    },
+    {
+      "file": "gothic/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 紫紺の夜空と雲の地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 紫紺の夜空と雲の地\nDeep rich ink-indigo cloudscape, wispy blue-lit clouds near the top decreasing into near-black blue-violet below, absolutely no moon or architecture.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/moon-cathedral.png",
+      "width": 564,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 上部右寄りの満月と尖塔の大聖堂のシルエット。下端は空に溶ける",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 上部右寄りの満月と尖塔の大聖堂のシルエット。下端は空に溶ける\nLandscape. Pale silvery big textured full moon slightly left behind dark near-black violet silhouette of a tall gothic cathedral with elaborate narrow spires and pointed lancets. Soften the base into a transparent violet mist. No background sky.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 紫から濃紺の夜空（月なし）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 紫から濃紺の夜空（月なし）\nSoft smoky dusty aubergine-black heavens at top, gradually deeper indigo-black below, very dim low contrast subtle vapor, absolutely no moon or architecture.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/moon-clouds.png",
+      "width": 640,
+      "height": 337,
+      "transparent": true,
+      "usage": "H 上部中央の満月と雲",
+      "anchor": "top",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 上部中央の満月と雲\nWide. Photoreal subdued bluish-purple full moon centered above a quiet veil of smoky violet clouds that fade into actual alpha.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/corner-screen.png",
+      "width": 640,
+      "height": 633,
+      "transparent": true,
+      "usage": "G 画面の角の大きい銀の唐草（左上向き1点。反転して4隅に使う）",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 画面の角の大きい銀の唐草（左上向き1点。反転して4隅に使う）\nOne thin L-shaped antique silver acanthus corner bracket, extends along top and left edges like an engraved Victorian book corner. Do not make a full border.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/corner-card.png",
+      "width": 640,
+      "height": 625,
+      "transparent": true,
+      "usage": "G カードの角の細い銀の唐草（左上向き1点）",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): カードの角の細い銀の唐草（左上向き1点）\nSingle small delicate L-shaped pewter acanthus corner, restrained strokes along left and top edges.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/corner-card-bold.png",
+      "width": 640,
+      "height": 547,
+      "transparent": true,
+      "usage": "H 二重線の枠に合う、少し太い角飾り（左上向き1点）",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 二重線の枠に合う、少し太い角飾り（左上向き1点）\nSingle L-shaped antique pewter ornament against alpha, two narrow parallel metal strands at outside, climbing leaves in the crook.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/flourish-large.png",
+      "width": 640,
+      "height": 320,
+      "transparent": true,
+      "usage": "G SPENT / LIVE の左下に置く大きめの唐草",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): SPENT / LIVE の左下に置く大きめの唐草\nSingle ornate bottom-left acanthus scroll flourishes towards the right and up, antique pewter. Wide and low.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/books-petal.png",
+      "width": 640,
+      "height": 211,
+      "transparent": true,
+      "usage": "G HOURS の左下の古い革の本の背と、紫の花びら",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): HOURS の左下の古い革の本の背と、紫の花びら\nLow wide fragment: horizontal antique dark indigo leather book spine with ornamental fine silver bands and NO lettering, with a single loose purple petal beside it.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/petal.png",
+      "width": 320,
+      "height": 312,
+      "transparent": true,
+      "usage": "G 紫の花びら1枚",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 紫の花びら1枚\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/arch-frame.png",
+      "width": 1200,
+      "height": 720,
+      "transparent": true,
+      "usage": "H 写真を囲む銀のアーチ枠。左右上の唐草と下の角飾りまで含む。内側は透明",
+      "window": {
+        "x": 0.038333,
+        "y": 0.048611,
+        "w": 0.9225,
+        "h": 0.897222
+      },
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 写真を囲む銀のアーチ枠。左右上の唐草と下の角飾りまで含む。内側は透明\nLandscape 5:3, broad shallow semicircular top arch and rectangular bottom, fine double silver rule, the four corners hold delicately engraved curling silver acanthus. Keep exterior and the entire arch-shaped PHOTO opening fully alpha-transparent. No backdrop whatsoever.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/candelabra.png",
+      "width": 327,
+      "height": 640,
+      "transparent": true,
+      "usage": "H 火の灯ったろうそくの燭台（写真の左下に重ねる）",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 火の灯ったろうそくの燭台（写真の左下に重ねる）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/books-stack.png",
+      "width": 640,
+      "height": 436,
+      "transparent": true,
+      "usage": "H 装飾された古書の山（写真の右下に重ねる）",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 装飾された古書の山（写真の右下に重ねる）\nSmall short stack of dark leather-bound antique books with finely engraved pewter ornament, spines facing viewer, no letters or numbers, bottom-right overlay.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/divider-star.png",
+      "width": 320,
+      "height": 37,
+      "transparent": true,
+      "usage": "H 細い線と四芒星の飾り罫（片側1点。反転して見出しと名前の左右に使う）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): 細い線と四芒星の飾り罫（片側1点。反転して見出しと名前の左右に使う）\nSingle very thin long horizontal pewter rule tapering on the left, ending on the right in a tiny luminous four-pointed star.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "gothic/texture-velvet.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G/H カードの地。濃い紫紺の細かな質感（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Midnight Victorian gothic; softly lit blue-violet moonlight over nearly-black indigo and pewter silver antiqued hardware, no saturated gold.\nObject specification (Japanese): カードの地。濃い紫紺の細かな質感（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G くすんだピンクの紙の地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): くすんだピンクの紙の地\nSoft washed dusty salmon pink textured paper, full bleed and even, no edge marks.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/brush-top-right.png",
+      "width": 640,
+      "height": 427,
+      "transparent": true,
+      "usage": "G 右上の黒と赤の太い斜めの刷毛跡",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の黒と赤の太い斜めの刷毛跡\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/brush-left.png",
+      "width": 144,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 左端の黒と赤の刷毛跡",
+      "anchor": "left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左端の黒と赤の刷毛跡\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/brush-bottom.png",
+      "width": 640,
+      "height": 154,
+      "transparent": true,
+      "usage": "G 下部の赤い刷毛跡",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下部の赤い刷毛跡\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H ピンクからグレーへの、ぼかした地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ピンクからグレーへの、ぼかした地\nFull bleed heavily defocused muted raspberry-pink light upper right to smoke grey and rose shadows below, subdued and uninterrupted.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/star-outline.png",
+      "width": 640,
+      "height": 585,
+      "transparent": true,
+      "usage": "G/H ピンクの手描きの星（一筆書き、大）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ピンクの手描きの星（一筆書き、大）\nOne pink angular slanted five-point star scribbled with marker in one rough open crossing line, visible pen grain.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/star-outline-small.png",
+      "width": 320,
+      "height": 301,
+      "transparent": true,
+      "usage": "G 小さい手描きの星の2個組",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 小さい手描きの星の2個組\nExactly two small pink pen-scribbled outline stars, one smaller, a close diagonal pair, significant scale variation.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/star-sticker.png",
+      "width": 320,
+      "height": 313,
+      "transparent": true,
+      "usage": "H 赤い塗りつぶしの星（白い手描きの縁）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 赤い塗りつぶしの星（白い手描きの縁）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/tape-star.png",
+      "width": 320,
+      "height": 152,
+      "transparent": true,
+      "usage": "H しわのある銀のテープ片に黒い星",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): しわのある銀のテープ片に黒い星\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/brush-underline.png",
+      "width": 640,
+      "height": 86,
+      "transparent": true,
+      "usage": "H 名前の下に引くピンクの刷毛の線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 名前の下に引くピンクの刷毛の線\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/ticket-red.png",
+      "width": 640,
+      "height": 626,
+      "transparent": true,
+      "usage": "H しわのある赤い紙のチケット。左右の半円の切り欠き、ミシン目、角の欠け。文字もバーコードもなし",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): しわのある赤い紙のチケット。左右の半円の切り欠き、ミシン目、角の欠け。文字もバーコードもなし\nNearly square red worn paper admission ticket, bright raspberry, one big half-circle notch on each side, corners notched, blank distressed paper face, subtle horizontal dotted perforation. Not a shred of lettering, numerals, bars, graphics or symbols.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/foil-corner.png",
+      "width": 320,
+      "height": 163,
+      "transparent": true,
+      "usage": "H チケット右下の、めくれた銀の箔",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): チケット右下の、めくれた銀の箔\nSingle irregular triangular piece of crinkled shiny silver foil lifting at a corner, wide thin tip bottom right, blank.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/paper-crumpled-white.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "H しわのある白い紙（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): しわのある白い紙（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "street/paper-crumpled-pink.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "H しわのある薄ピンクの紙（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Alt street fashion palette. Worn tactile print, matte hot red, fuchsia and charcoal, muted salmon pink paper.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): しわのある薄ピンクの紙（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 黒に近い地に、深紅の布の光沢がぼんやり",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黒に近い地に、深紅の布の光沢がぼんやり\n\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/ruby-top.png",
+      "width": 640,
+      "height": 427,
+      "transparent": true,
+      "usage": "G 右上の大きなカットルビーと、弧を描くガラスの縁",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の大きなカットルビーと、弧を描くガラスの縁\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/ruby-bottom.png",
+      "width": 640,
+      "height": 448,
+      "transparent": true,
+      "usage": "G 左下の透明な宝石とルビー",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左下の透明な宝石とルビー\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/perfume.png",
+      "width": 411,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 右下の赤い液体の香水瓶（銘柄のない形）",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右下の赤い液体の香水瓶（銘柄のない形）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/reflection-floor.png",
+      "width": 1200,
+      "height": 480,
+      "transparent": true,
+      "usage": "G 下端の鏡面の皿と水面のような反射",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下端の鏡面の皿と水面のような反射\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 黒の地に、右上を流れる深紅の絹の帯",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黒の地に、右上を流れる深紅の絹の帯\nBlack with a flowing streak of deep red softly reflective silk in upper right, silk fades naturally into near black with very dark lower part, no added objects.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/crystal-shard.png",
+      "width": 640,
+      "height": 450,
+      "transparent": true,
+      "usage": "H 写真の左下に重ねる、手前のぼけたガラスの結晶の帯と光の粒",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 写真の左下に重ねる、手前のぼけたガラスの結晶の帯と光の粒\nOut-of-focus extreme macro blade of transparent glass cutting diagonally from upper left toward lower right, sparse bright out-of-focus white dots and deep crimson transmittance, feathered alpha edges, no background.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "ruby/glass-sheen.png",
+      "width": 640,
+      "height": 372,
+      "transparent": true,
+      "usage": "G/H 黒いガラスのカードに重ねる斜めの白い反射（半透明）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Black glass, polished optically realistic crystal, deep garnet highlights, premium product photography, soft directional light from top right.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黒いガラスのカードに重ねる斜めの白い反射（半透明）\nA single long broad diagonal soft satiny specular white band angled / with strongly feathered falloff, photographic glass reflection overlay. White gray peaks at 35% opacity. Actual alpha fades smoothly down to zero all around, no area of opaque black or opaque white.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 生成りの紙の地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 生成りの紙の地\nA neutral pale cream warm ivory handmade paper scan, perfectly uncolored, uniform tone from edge to edge, subtle fine fibrous texture from side light. No stain, no watercolor wash, no flecks of blue or green, no decorations, no objects. Portrait seamless full bleed.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/gingham-left.png",
+      "width": 640,
+      "height": 620,
+      "transparent": true,
+      "usage": "G 左上端の、ちぎった青いギンガムチェックの紙",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左上端の、ちぎった青いギンガムチェックの紙\nOne paper cutout with an L-like outline that hugs the top and left edges of a page. Broad oat-white and powder blue woven gingham, casually torn irregular inner edge, no beige base layer.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/gingham-bottom-left.png",
+      "width": 640,
+      "height": 320,
+      "transparent": true,
+      "usage": "G 左下の同じ紙",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左下の同じ紙\nBroad low patch of woven oat-white and washed blue gingham paper with an irregular diagonal tear, suited to laying across the bottom-left edge, no fabric elsewhere.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/gingham-bottom-right.png",
+      "width": 427,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 右下の同じ紙",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右下の同じ紙\nTall thin piece of soft blue and ivory gingham paper flaring at the bottom-right corner, fuzzy torn inner edge.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/lace-corner.png",
+      "width": 640,
+      "height": 394,
+      "transparent": true,
+      "usage": "G 右上の生成りのレース",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の生成りのレース\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/film-negative.png",
+      "width": 640,
+      "height": 340,
+      "transparent": true,
+      "usage": "G 右上の斜めのフィルムネガ（コマは無地か淡い空）",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の斜めのフィルムネガ（コマは無地か淡い空）\nOne length of vintage shaded tea-brown photographic negative at a gentle clockwise angle, authentic rectangular sprocket holes and three exposed blank muted bluish gray frames with faint pale cloudy sky. No markings.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/flower-sprig.png",
+      "width": 118,
+      "height": 320,
+      "transparent": true,
+      "usage": "G 白い小花の一枝",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 白い小花の一枝\nPhotoreal flat lay cutout of one tiny slender soft muted green chamomile sprig, single little white daisy bloom on top with golden button center and three slim leaves. Vertical 2.5:1, one stem, fine organic natural lighting. Clean isolated edges, no bloom or halo, no backdrop. Real plant photography on transparent alpha.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/flower-bunch.png",
+      "width": 450,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 右下の白い小花の束",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右下の白い小花の束\nPhotoreal natural macro photo cutout of five small white chamomile-like daisies with tiny golden centers, each on slender long olive-green stems. Gentle sun from upper left. Grow upward from a shared loose stem area at bottom right, no bouquet ties, lace, ribbon, foam, label, vase or wraps. Clean isolated edges, no halo or paint texture. Real plant photography on transparent alpha.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-gingham.png",
+      "width": 320,
+      "height": 98,
+      "transparent": true,
+      "usage": "G 青いギンガムのマスキングテープ",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 青いギンガムのマスキングテープ\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-green.png",
+      "width": 320,
+      "height": 90,
+      "transparent": true,
+      "usage": "G 黄緑のマスキングテープ",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黄緑のマスキングテープ\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/film-sky.png",
+      "width": 640,
+      "height": 364,
+      "transparent": true,
+      "usage": "G 青空と雲が写ったフィルム2コマ（ON REPEAT の右）",
+      "anchor": "right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 青空と雲が写ったフィルム2コマ（ON REPEAT の右）\nOne diagonally tilted vintage black film negative strip with exactly two rectangular frames of spring sky and cumulus clouds; tiny open perforations. Strictly no persons or writing.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/grid-scrap.png",
+      "width": 640,
+      "height": 320,
+      "transparent": true,
+      "usage": "G 緑の方眼紙の切れ端",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 緑の方眼紙の切れ端\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-heart.png",
+      "width": 312,
+      "height": 320,
+      "transparent": true,
+      "usage": "G/H 黄緑の手描きのハート",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黄緑の手描きのハート\nExactly ONE tiny casual open-outline heart in pale olive-green dry fine-point pencil, slightly irregular and leaning right, with tapering handdrawn tail. Unfilled heart; center and exterior true empty alpha. Fine thin line only, no watercolor, no sticker, no white halo, no emblem, no text.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-stars-blue.png",
+      "width": 320,
+      "height": 246,
+      "transparent": true,
+      "usage": "G 青い手描きの星2個",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 青い手描きの星2個\nTwo small five-point overlapping-crossing line doodles drawn with very fine dusty denim blue pencil, one smaller. Open thin outlines, one stroke line per star, their interiors and exterior all transparent, no fill, no coloring, no sticker border, no raised embossed 3D.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/paper-card.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G カードの地の生成りの厚紙（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): カードの地の生成りの厚紙（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 上が水色の空、下がくすんだ緑へ移る地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 上が水色の空、下がくすんだ緑へ移る地\n\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/leaves-top.png",
+      "width": 640,
+      "height": 368,
+      "transparent": true,
+      "usage": "H 右上のぼけた葉の枝",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上のぼけた葉の枝\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/clover-field.png",
+      "width": 1200,
+      "height": 617,
+      "transparent": true,
+      "usage": "H 下端の白いシロツメクサ",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下端の白いシロツメクサ\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/notebook.png",
+      "width": 1200,
+      "height": 844,
+      "transparent": true,
+      "usage": "H 左にリング金具のある手帳のページ（重なった紙の厚みと、後ろからのぞく緑のギンガム布を含む）。ページは無地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左にリング金具のある手帳のページ（重なった紙の厚みと、後ろからのぞく緑のギンガム布を含む）。ページは無地\nLandscape 1.42:1, front-facing and nearly flat. Closed-bound single open rectangular notebook page on a stack of pages, ring binding visible down the left edge only and sage gingham peeking behind top and right edge. Blank unobstructed ivory page. No other decorations.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/film-perforation.png",
+      "width": 42,
+      "height": 640,
+      "transparent": true,
+      "usage": "H 写真の左端に重ねる縦のフィルムの穴の列",
+      "anchor": "left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 写真の左端に重ねる縦のフィルムの穴の列\nStraight thin vertical strip of translucent vintage charcoal film edge with a single even vertical row of authentic small rectangular transparent sprocket holes. Keep strip straight. Tall narrow portrait.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/torn-label.png",
+      "width": 640,
+      "height": 210,
+      "transparent": true,
+      "usage": "H 名前を載せる、ちぎった生成りの紙",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 名前を載せる、ちぎった生成りの紙\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-pink.png",
+      "width": 320,
+      "height": 95,
+      "transparent": true,
+      "usage": "H ピンクの無地のマスキングテープ（MY FAVORITE の下地）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ピンクの無地のマスキングテープ（MY FAVORITE の下地）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-pink-grid.png",
+      "width": 320,
+      "height": 84,
+      "transparent": true,
+      "usage": "H ピンクの格子のマスキングテープ（CHEKI の下地）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ピンクの格子のマスキングテープ（CHEKI の下地）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-sage.png",
+      "width": 320,
+      "height": 83,
+      "transparent": true,
+      "usage": "H くすんだ緑のしわのテープ（SPENT の下地）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): くすんだ緑のしわのテープ（SPENT の下地）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-blue.png",
+      "width": 320,
+      "height": 86,
+      "transparent": true,
+      "usage": "H 水色のしわのテープ（LIVE の下地）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 水色のしわのテープ（LIVE の下地）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/washi-beige.png",
+      "width": 320,
+      "height": 78,
+      "transparent": true,
+      "usage": "H 半透明のベージュのテープ（ON REPEAT の上端）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 半透明のベージュのテープ（ON REPEAT の上端）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/clover-sticker.png",
+      "width": 291,
+      "height": 320,
+      "transparent": true,
+      "usage": "H 白縁の四つ葉のクローバーのシール",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 白縁の四つ葉のクローバーのシール\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/star-sticker.png",
+      "width": 320,
+      "height": 309,
+      "transparent": true,
+      "usage": "H 白縁の黄色い星のシール",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 白縁の黄色い星のシール\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-pins.png",
+      "width": 320,
+      "height": 287,
+      "transparent": true,
+      "usage": "H 緑の手描きの斜め線と丸（右上の飾り）",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 緑の手描きの斜め線と丸（右上の飾り）\nPencil doodle of two tiny separated slanted olive strokes that each pass through a tiny hollow handdrawn circle, like casually drawn sewing pins; orientation diagonal /, no letters.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-underline.png",
+      "width": 320,
+      "height": 41,
+      "transparent": true,
+      "usage": "H 名前の下の緑の走り書きの線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 名前の下の緑の走り書きの線\nSparse wide and low sage-green handwritten pencil underline with one loose retraced zig, no accompanying text.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-smile.png",
+      "width": 320,
+      "height": 316,
+      "transparent": true,
+      "usage": "H 手描きのにこちゃん",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 手描きのにこちゃん\nA small thin olive green pencil hand-drawn imperfect circle containing exactly two dots and a curved smile, no surrounding items.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-double-line.png",
+      "width": 320,
+      "height": 83,
+      "transparent": true,
+      "usage": "H 手描きの二重線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 手描きの二重線\nTwo short parallel strokes of slightly slanting olive green pencil, organic misalignment.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-mic.png",
+      "width": 320,
+      "height": 151,
+      "transparent": true,
+      "usage": "H 手描きのマイクとハートの線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 手描きのマイクとハートの線\nSingle casually drawn very thin olive pencil outline of a small microphone pointing up right, with a curling cable that makes one small heart. No fill or sticker border.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/doodle-spark.png",
+      "width": 320,
+      "height": 176,
+      "transparent": true,
+      "usage": "H 手描きの3本の強調線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 手描きの3本の強調線\nExactly THREE thin short simple slightly splayed olive pencil ticks / emphasis lines with subtly irregular dry-pencil texture. Pencil width less than 2% of the design width. Unfilled ink strokes; no thick painted shapes, no watercolor, no taper wider than pencil nib, no sticker effect.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/kraft-card.png",
+      "width": 1200,
+      "height": 600,
+      "transparent": true,
+      "usage": "H ふちをちぎった生成りの紙（ON REPEAT の地）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ふちをちぎった生成りの紙（ON REPEAT の地）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/memo-blue.png",
+      "width": 1200,
+      "height": 832,
+      "transparent": true,
+      "usage": "H 上に綴じ穴、下をちぎった水色のメモ紙",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 上に綴じ穴、下をちぎった水色のメモ紙\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/lined-ticket.png",
+      "width": 1200,
+      "height": 502,
+      "transparent": true,
+      "usage": "H 左に綴じ穴、中央にミシン目のある罫線の紙（横長）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左に綴じ穴、中央にミシン目のある罫線の紙（横長）\nA blank pale warm ivory vintage lined notebook ticket for two columns. Landscape width twice height. Left edge row of genuine punched holes. Across center exactly one fine vertical perforation. Very faint graphite parallel horizontal rules. No flowers, doodles, tape, motifs, stickers, numbers, words, or washed colors.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/paperclip.png",
+      "width": 130,
+      "height": 320,
+      "transparent": true,
+      "usage": "H 銀のクリップ",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 銀のクリップ\nOne standard simple elongated oval silver wire paper clip, office stationery Gem-style double-loop bent single 1 millimeter steel wire, seen top-down. Shape a narrow loop within an elongated oval loop, tilt 15 degrees, aspect height about 3 times its width. It has no flat housing, no black clip jaws, no handles, no clipboard, no paper, no binder clip, just one standard wire paperclip. True transparency outside and within its wire.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/ticket-stub.png",
+      "width": 320,
+      "height": 153,
+      "transparent": true,
+      "usage": "H 小さな古い半券（文字なし）",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 小さな古い半券（文字なし）\nA tiny tan old fashioned handmade ticket piece with gently perforated edges and creases, absolutely blank, no markings or decorative symbols.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/gingham-patch.png",
+      "width": 640,
+      "height": 242,
+      "transparent": true,
+      "usage": "H 緑のギンガム布の切れ端（下のカードの後ろ）",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 緑のギンガム布の切れ端（下のカードの後ろ）\nA wide low sage-and-ivory checked cotton swatch with rough irregularly cut edge, gently rumpled, sized behind a horizontal stationery card.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "scrapbook/photo-mount.png",
+      "width": 1200,
+      "height": 780,
+      "transparent": true,
+      "usage": "H 主役写真のすぐ外側に重なる生成りの薄紙。左のフィルムとは別レイヤー。ほぼ長方形の開口は完全透過。",
+      "window": {
+        "x": 0.039167,
+        "y": 0.073077,
+        "w": 0.9175,
+        "h": 0.858974
+      },
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Analog springtime scrapbook. Faded sky blue, fresh sage and buttery ivory, vintage physical craft and delicate paper texture; diffused sunlight.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 主役写真のすぐ外側に重なる生成りの薄紙。左のフィルムとは別レイヤー。ほぼ長方形の開口は完全透過。\nLandscape 1.47:1, front-facing and straight. A single vintage pale cream torn thin paper photographic mounting frame, extremely narrow and delicate textured fibrous edges, no dark border. Huge central rectangular fully alpha transparent opening holds the photo, plus transparent exterior. No tape, no photo, no text, no binding, no shadows across the opening.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 淡いピンクとラベンダーの真珠光沢の地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 淡いピンクとラベンダーの真珠光沢の地\nPhotograph abstract macro of one continuous sheet of pale pink lavender mother-of-pearl surface. Full bleed fields of soft iridescent pale pink, violet, and creamy white light, softly diffuse diagonal patches. It is the base material sampled from the plain inside of a surface, without discrete things. Absolutely no lace, pearls, jewelry, floral shapes, leaves, ribbons, sparkles, fabric trim, framing, objects, strokes or edge accents anywhere. This is an empty material plate.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/lace-top.png",
+      "width": 1200,
+      "height": 262,
+      "transparent": true,
+      "usage": "G 左上から上端の白いレース",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左上から上端の白いレース\nA wide low transparent white French floral scalloped lace trim upon the upper edge; front-facing thin cloth threads, scallops pointing down, real open weave and alpha between threads, no framed paper.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/lace-side.png",
+      "width": 114,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 左右の端のレース（片側1点、反転して使う）",
+      "anchor": "left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左右の端のレース（片側1点、反転して使う）\nOne tall slim white scalloped floral lace trim for the left screen edge. Motif extends to the right edge of the strip, true alpha between threads.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/lace-bottom.png",
+      "width": 1200,
+      "height": 225,
+      "transparent": true,
+      "usage": "G 下端のレース",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下端のレース\nOne wide low white floral lace trim emerging from lower edge, upward-facing scallops with genuine transparent holes in thin threads.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/ribbon-pearl.png",
+      "width": 640,
+      "height": 327,
+      "transparent": true,
+      "usage": "G 右上の大きなピンクのリボン（中央に真珠、薄布の帯）",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の大きなピンクのリボン（中央に真珠、薄布の帯）\nA simple large dusty blush pink translucent satin bow made with exactly one smooth plain ribbon with two loops and long thin flowing sheer tails extending mostly left. ONE large round cream pearl right on the plain knot, no setting or clasp. No mini flowers, leaves, lace embroidery, sprigs, gold, gemstones, ring around pearl, added decoration or surrounding fog. Alpha is 0 outside the ribbon.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/sparkles.png",
+      "width": 640,
+      "height": 425,
+      "transparent": true,
+      "usage": "G 光の粒を散らしたもの",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 光の粒を散らしたもの\nA sparse broad scattering of delicate tiny pearl-white flecks, a few softly diffused tiny four-point glitter highlights. Entire space around the individual points fully alpha-transparent.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/pearl.png",
+      "width": 315,
+      "height": 320,
+      "transparent": true,
+      "usage": "G/H 真珠1粒",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 真珠1粒\nExactly ONE classic small round ivory freshwater pearl, like one loose isolated jewelry bead. Naturally smooth uninterrupted nacre, softly pink reflection, simple spherical outline. NO lace, embossing, flower, leaves, ribbon, gold setting, crack or anything besides the plain pearl itself.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/pearl-pair.png",
+      "width": 320,
+      "height": 289,
+      "transparent": true,
+      "usage": "G 真珠2粒",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 真珠2粒\nExactly TWO isolated smooth round ivory freshwater pearl beads only, touching diagonally, larger upper right and smaller lower left, moment-like soft pink luminous reflection. Absolutely no lace, jewelry mount, metal, flowers, floral imprint, seam, ribbon, stem or other items.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/sakura-branch.png",
+      "width": 640,
+      "height": 213,
+      "transparent": true,
+      "usage": "G 淡い桜の枝（HOURS の中）",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 淡い桜の枝（HOURS の中）\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/petals.png",
+      "width": 415,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 散る花びら数枚",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 散る花びら数枚\nExactly five loose detached real cherry blossom petals drifting separately in a narrow group, pale blush pink with lilac tint, gentle light. Naturally thin smooth petals, faint biological veins. No fabric, no lace, no material prints, no decorations and no flower heads.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/flowers-bottom-left.png",
+      "width": 640,
+      "height": 591,
+      "transparent": true,
+      "usage": "G 左下の淡い紫の花",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左下の淡い紫の花\nNatural macro photo cutout of a small group of pale lavender spring flowers, natural purple and pink translucent petals, few light buds. Stems converge into the bottom-left corner, flowers flowing to upper right. No lace, embroidery, jewelry, fabric, ornaments, decorative ribbons or brooches.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/flowers-bottom-right.png",
+      "width": 617,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 右下の小花",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右下の小花\nNatural macro photo cutout of several modest pale blush pink fresh cherry blossoms and some tiny pale lavender buds on a short stem rising from bottom right. No lace, beads, leaves in unusual colors, ribbon, frills, jewels or external ornament.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H ラベンダーからピンクのやわらかい地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): ラベンダーからピンクのやわらかい地\nAbstract full bleed seamless very soft matte portrait gradient with a nearly imperceptible gauzy airbrush atmosphere, dusty grey lavender left and misty pale rose at upper right, lower half muted cool lavender. Minimal empty field of colored light only, no perceptible objects, no mother-of-pearl streaks, no bokeh dots, no lace, no leaves, no flowers, no ribbons, no jewelry, no stars, no edges, absolutely no design or decorative framing.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/hero-card.png",
+      "width": 1200,
+      "height": 1219,
+      "transparent": true,
+      "usage": "H 主役の写真の下に敷く淡紫のカード。左上と左下にレース",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 主役の写真の下に敷く淡紫のカード。左上と左下にレース\nNearly square portrait 1.03:1 subtly pearlescent pastel lavender paper card front-on, smooth blank opaque surface, delicate white lace hugging its top-left and bottom-left corners ONLY. Actual alpha outside card, no photo opening because a separate oval frame is layered on this backing card. No other embedded decoration.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/pearl-string.png",
+      "width": 640,
+      "height": 443,
+      "transparent": true,
+      "usage": "H 右上の真珠の連",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の真珠の連\nExactly ONE straight diagonal slash of beads descending from upper left to lower right: a short single strand of eight simple round ivory pearls, pearls freestanding with tiny gaps, uniform small size, natural pink lavender iridescence. Absolutely no embroidery, decoration, clasp, flower, branches, lace, ribbon, frills, strings beyond the beads, sparkle dots or shadow field.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/flowers-hero-top.png",
+      "width": 640,
+      "height": 541,
+      "transparent": true,
+      "usage": "H カード右上の淡い花",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): カード右上の淡い花\nNatural macro photograph of a little spray of three pure pale lilac fresh spring flowers, gently lit with translucent petals, short thin stem leads toward the top right. No lace, ribbon, decorative mesh, ornamental jewelry, artificial fabric, floral arrangements or brooch.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/flowers-hero-bottom.png",
+      "width": 590,
+      "height": 640,
+      "transparent": true,
+      "usage": "H カード左下の淡い花",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): カード左下の淡い花\nPhotoreal cutout of three fresh dusty lavender and blush blossoms on a very short natural stem, light from upper left, blooms fan from bottom left. Bare natural flowers only, no fabric, embroidery, mesh, ribbon, beads, attachments, decorative brooch or glow.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/oval-frame.png",
+      "width": 1200,
+      "height": 821,
+      "transparent": true,
+      "usage": "H 横に少し広い楕円の、真珠色の細い枠。内側は透明",
+      "window": {
+        "x": 0.039167,
+        "y": 0.058465,
+        "w": 0.921667,
+        "h": 0.885505
+      },
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 横に少し広い楕円の、真珠色の細い枠。内側は透明\nOne very thin double pearlescent white metal horizontal ellipse photo frame, shape horizontal oval ~1.2:1 from front, minimalist. Photo opening fully transparent; exterior fully transparent; no decoration including strings or ribbons.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/ribbon-bow.png",
+      "width": 524,
+      "height": 640,
+      "transparent": true,
+      "usage": "H チェキの右下に重ねる藤色のサテンのリボン（長い垂れ）",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): チェキの右下に重ねる藤色のサテンのリボン（長い垂れ）\nExactly one simple plain violet lavender satin bow with two smooth loops and two long flowing tails pointing down. Naturally luminous plain satin. No floral motifs, no embroidery, no lace, no pearls, no foliage, no decoration, no trim on the fabric itself. Entire bow fully visible.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/divider-sparkle.png",
+      "width": 320,
+      "height": 25,
+      "transparent": true,
+      "usage": "H 細い線とひし形の光の飾り罫（片側1点）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 細い線とひし形の光の飾り罫（片側1点）\nOne ultra-thin horizontal muted mauve hairline with a single tiny diamond-shaped four-pointed star fixed to its left end. Minimal print, line barely visible. Width greater than 8x height. Exactly one star and one straight short line, all else transparent. Do not add flower, tassel, lace, pearl, spirals, lettering or ornament.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/divider-swirl.png",
+      "width": 320,
+      "height": 61,
+      "transparent": true,
+      "usage": "H 名前の左右の曲線の飾り（片側1点）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 名前の左右の曲線の飾り（片側1点）\nOne tiny thin dark muted plum printed calligraphic loop, like a flattened horizontally stretched one-loop flourished curve tapering at both ends. Single unadorned hairline from start to end. No flowers, petals, leaves, diamonds, branches, or additions. True alpha on both sides.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/stats-frame.png",
+      "width": 1200,
+      "height": 319,
+      "transparent": true,
+      "usage": "H 3区画に分かれた、角が内側にえぐれた真珠色の枠（区切りに四芒星）。横長",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Quiet pastel palette and soft neutral studio light. Product and natural macro photography or fine printed ornament as specified. Render precisely the named object alone. Do not decorate the object itself.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 3区画に分かれた、角が内側にえぐれた真珠色の枠（区切りに四芒星）。横長\nWide 4:1 horizontal ornamental blank UI backing card. Exactly three side-by-side equal blank light opalescent pearl panels. Subtly concave trimmed corners, only two hairline separators, a single small four-point sparkle at center of each separator. Thin pearl-white lacquering border, simple blank face. No flowers, petals, leaves, ribbons, moldings, extra stars, cladding, text or printed patterns. Fully transparent outside.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "bloom/texture-holo.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G/H 白〜淡紫の虹色の光沢（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Ethereal pastel lavender #dfcde8, muted petal pink and mother-of-pearl, gentle pearlescent shimmer and soft diffused light, fine botanical and lace detail.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 白〜淡紫の虹色の光沢（texture）\nSquare covar-free material tile of smooth real mother-of-pearl sheen. Pale oyster white with desaturated silver lilac plus very subtle spectral highlights as soft optical interference only. Edge to edge, abstract low contrast, similar to a plain unprinted opalescent foil photographed flat. No motif of any kind, no lace, no fabric, no leaves, no flowers, no ribbons, no jewelry, no stars, no embossing, no edges.\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 黒いざらついたコンクリート壁",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黒いざらついたコンクリート壁\nBlack graphite grey monochrome coarse cement texture, exact black and grey grayscale values only. Macro flat ortho photograph of an uninterrupted large patch of concrete. Portrait, edge to edge. Entire sheet evenly colored black with subtle scratches and a few concrete hairline microcracks. No paint of any color, no colored pixels, no paint stains, no border, no logos, no paper grain, no accents.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/spray-red-top.png",
+      "width": 640,
+      "height": 610,
+      "transparent": true,
+      "usage": "G 右上の赤いスプレーの飛沫と垂れ",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右上の赤いスプレーの飛沫と垂れ\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/crown-lime.png",
+      "width": 640,
+      "height": 581,
+      "transparent": true,
+      "usage": "G 黄緑のスプレーで描いた王冠（垂れ付き）",
+      "anchor": "top",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黄緑のスプレーで描いた王冠（垂れ付き）\nOne loose street-style crown mark sprayed quickly in neon lime green paint. Three tall narrow jagged prongs made of thin angular diagonal spray strokes, slightly slanting right, and one quick curved thin horizontal baseline. Sparse individual spray specks only immediately adjacent. Two narrow paint drips from the lower edge. Large clear open transparent interior, no fog or glow, no white matte, no additional marks, no second color.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/scratch-lime.png",
+      "width": 640,
+      "height": 205,
+      "transparent": true,
+      "usage": "G 黄緑の走り書きの斜線",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 黄緑の走り書きの斜線\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/tag-gray.png",
+      "width": 640,
+      "height": 461,
+      "transparent": true,
+      "usage": "G 灰色の抽象的なスプレーの落書き（文字に読めないもの）",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 灰色の抽象的なスプレーの落書き（文字に読めないもの）\nOne cluster of nonlinguistic abstract grey aerosol marks and short wide streaks, smudges and drips. No alphanumeric letter-like graffiti, no recognizable word or tag.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/splatter-red.png",
+      "width": 640,
+      "height": 422,
+      "transparent": true,
+      "usage": "G/H 赤い絵の具の飛沫",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 赤い絵の具の飛沫\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 明るい灰色のコンクリート壁",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 明るい灰色のコンクリート壁\nLight neutral grey real rough cement texture, monochrome black-white grayscale values only. Flat direct scan of a worn clean unfinished gray concrete wall with uneven small pores and a few fine marks. NO paint, stickers, stripes, edge marks, no bright colors, brush marks, letters, illustration, shiny finish or border. Pure concrete material extends uninterrupted to every corner.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/paint-red-top.png",
+      "width": 640,
+      "height": 427,
+      "transparent": true,
+      "usage": "H 上部右の赤い刷毛跡",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 上部右の赤い刷毛跡\nSingle slash / of bright crimson red housepaint dry-brush across a transparent surface, angled from low left to high right, dynamic and highly textured like one swipe of bristle brush. One color only: strong vermilion red. No lime, green, yellow, orange, white, no other paint stroke or decoration.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/paint-red-bottom.png",
+      "width": 640,
+      "height": 122,
+      "transparent": true,
+      "usage": "H 下端の左右の赤い刷毛跡",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下端の左右の赤い刷毛跡\nWide horizontal composition of separate red dry broad brush scuffs flanking lower left and lower right corners; large blank transparent gap in the middle.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/underline-lime.png",
+      "width": 640,
+      "height": 137,
+      "transparent": true,
+      "usage": "H 名前の下の黄緑の太い刷毛の線",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 名前の下の黄緑の太い刷毛の線\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/drip-lime.png",
+      "width": 640,
+      "height": 442,
+      "transparent": true,
+      "usage": "H HOURS の右上の黄緑の垂れる塗料",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Rough street art, red pigment #eb101c, acidic fluorescent lime #cbf52e, distressed monochrome concrete. Texture with physical paint specks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): HOURS の右上の黄緑の垂れる塗料\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/crowd-lights.jpg",
+      "width": 640,
+      "height": 640,
+      "transparent": false,
+      "usage": "H LIVE カードの背景。赤い舞台照明とスモーク。下と左は黒。共通規則に合わせ無人。",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Dark concert photograph of red light and atmosphere, deep matte blacks.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 赤い照明とスモークだけのライブ会場。左と下は黒。\nOne documentary photo of an empty indoor concert venue during lights-only rehearsal. Camera aimed across unoccupied black air in the venue. Exactly two very small theatrical red spotlights high in the frame cast short beams through controlled fine haze. Keep left 40 percent and bottom 20 percent near black, scene very dark overall. No audience, performer, figure, hands, body, no graphic frame, no paint, no splatters, no lime color, no graphics, no text. Only light, stage haze and low key background. Compact near-square photo.\nFull bleed graphic texture vignette for a card; no UI.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/tape-red.png",
+      "width": 320,
+      "height": 106,
+      "transparent": true,
+      "usage": "H 赤いテープ片",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 赤いテープ片\nOne physical torn straight matte vermilion red paper masking tape strip in landscape, slightly tilted upwards, realistic peeling textures, blank unprinted plain red. No green, neon, black graffiti, extra colors, pattern, splatters, text or doodle. Alpha outside.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/texture-red.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "H 傷のある赤い塗装面（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 傷のある赤い塗装面（texture）\nSeamless square macro tile of intense vermilion-red painted industrial steel. Same red hue over entire frame, fine shallow scratches and subtle dark red abrasion only. No second color, printed shapes, green, yellow, outlines, pictures, decals or blobs. Uniform frontal lighting, fill every edge.\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "graffiti/texture-concrete-light.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "H 薄い灰色のコンクリート（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Photoreal technical material sample or individual tactile mark, flat neutral studio lighting. Keep image monochrome unless exactly specified. No additional patterns or colors.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 薄い灰色のコンクリート（texture）\nSeamless square tile real pale grey concrete cast wall, fine grained faint mottling, neutral black-white grayscale only, fully desaturated, even light, no paint, no pigments, no color dots, no graphic or markings.\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 濃紺の地",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 濃紺の地\nNear-black desaturated midnight navy field with a subtle fine stony atmospheric grain. No architectural shapes or bolts.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/slab-top.png",
+      "width": 1200,
+      "height": 591,
+      "transparent": true,
+      "usage": "G 上部を斜めに横切る、光の当たるコンクリートの壁面",
+      "anchor": "top",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 上部を斜めに横切る、光の当たるコンクリートの壁面\nWide single architectural concrete plane with a steep diagonal top edge descending from left to right, silver blue angular light on face and a soft falloff into transparency underneath, no room behind it.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/texture-brushed-silver.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G 銀のヘアライン加工の金属（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 銀のヘアライン加工の金属（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/texture-brushed-navy.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G 濃紺の金属・石の質感（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 濃紺の金属・石の質感（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/light-slab-card.png",
+      "width": 640,
+      "height": 233,
+      "transparent": true,
+      "usage": "G HOURS のカードに差す斜めの光の帯",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): HOURS のカードに差す斜めの光の帯\nSingle photographic crop of a rough concrete surface with a diagonal band of cool light, soft fade to actual alpha around it, horizontally elongated.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 灰色の打ち放しコンクリート建築と、斜めの光",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 灰色の打ち放しコンクリート建築と、斜めの光\nFull height photograph of empty modern grey brutalist cast concrete planes, crisp diagonal side light brighter in the upper half, lower half recedes into shadowy navy gray, background plate only.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/arch-hours.jpg",
+      "width": 800,
+      "height": 400,
+      "transparent": false,
+      "usage": "H HOURS の右側に敷く、斜めの光が差すコンクリート建築。左側は濃紺に溶ける（横長）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): HOURS の右側に敷く、斜めの光が差すコンクリート建築。左側は濃紺に溶ける（横長）\nVery wide architectural concrete view, left two thirds near-black navy allowing an overlay and no objects, single clean shaft of diagonal cool white light on the wall at far right.\nFull bleed graphic texture vignette for a card; no UI.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/corner-concrete-left.png",
+      "width": 640,
+      "height": 585,
+      "transparent": true,
+      "usage": "H SPENT の左下の壁の角",
+      "anchor": "bottom-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): SPENT の左下の壁の角\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "concrete/corner-concrete-right.png",
+      "width": 640,
+      "height": 411,
+      "transparent": true,
+      "usage": "H LIVE の右上の斜めの壁",
+      "anchor": "top-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Nocturnal brutalist architecture, cold steel #929dac and pitch dark ink navy #10192a, honest pitted cast concrete, sharp narrow directional diagonals and subtle halation.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): LIVE の右上の斜めの壁\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/bg-grid.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "G 鮮やかな青空と雲",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Daylight, desaturated blue or natural ivory where specified.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 鮮やかな青空と雲\nPortrait open clear bright medium blue sky, a few soft real white cumulus clouds in the high right, sky only, no foliage or landscape.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/leaves-top-left.png",
+      "width": 640,
+      "height": 574,
+      "transparent": true,
+      "usage": "G 左上の若葉の枝",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Authentic small botanical or stationery subjects, fine real textures, warm ivory and natural daylight as specified. No extra decoration.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 左上の若葉の枝\nReal natural photo, late spring sun from upper right backlighting a diagonally drooping young tree branch from top left, small fresh olive green leaves with bright yellow-green highlights and a few softly out of focus leaf tips. Cropped branch starts top left and trails down. No paper illustration, watercolor, background scenery, white matte or halo; true alpha behind leaves.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/campus-bottom.png",
+      "width": 1200,
+      "height": 204,
+      "transparent": true,
+      "usage": "G 下端の芝生と、右下の石造りの校舎（紋章や文字なし）。上は空に溶ける",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Authentic small botanical or stationery subjects, fine real textures, warm ivory and natural daylight as specified. No extra decoration.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 下端の芝生と、右下の石造りの校舎（紋章や文字なし）。上は空に溶ける\nTrue-to-life analog landscape photograph cutout: wide low strip of green campus grass along the bottom edge, small gray warm stone Gothic revival university building far in the RIGHT third and a few medium-sized green trees. Keep building at natural distance and understated size. No flags, seals, lettering, shields, visitors or people. Above the grass and building and behind all trees the sky is missing fully and is genuine alpha. Absolutely no clouds, blue sky, painted swatches, masked sky patches or irregular color blob. Top edge of the natural photo subjects soft and clean. Camera looking straight over the grass. Framing 3:1, bottom anchors.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/airmail-stripe.png",
+      "width": 1200,
+      "height": 114,
+      "transparent": true,
+      "usage": "G/H 青と生成りの斜めのエアメール縞の帯（左右につなげられる）",
+      "anchor": "bottom",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 青と生成りの斜めのエアメール縞の帯（左右につなげられる）\nOne narrowly cropped repeatable horizontal classic pale ochre cream and faded medium blue diagonal airmail stripes printed on textured ivory stock. Equal stripe angles, integer complete repeat units, match pattern cleanly at left and right. Genuine alpha immediately above and below the strip.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/postmark-blue.png",
+      "width": 640,
+      "height": 270,
+      "transparent": true,
+      "usage": "G 青い消印。飛行機の印と波線（文字なし）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 青い消印。飛行機の印と波線（文字なし）\nOne circular inked postmark with a tiny original airplane silhouette only in the circle and four fine wavering cancellation lines continuing to its left, empty circle margin without any characters marks. Stamped faded blue ink, actual alpha inside and outside ring.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/stamp-edge.png",
+      "width": 72,
+      "height": 640,
+      "transparent": true,
+      "usage": "G 切手のミシン目の縁（縦の帯）",
+      "anchor": "right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Authentic small botanical or stationery subjects, fine real textures, warm ivory and natural daylight as specified. No extra decoration.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 切手のミシン目の縁（縦の帯）\nBlank vertical sliver of ivory paper from the right edge of a blank postage stamp. Narrow vertical shape aspect width 1:9. One single repeated row of rounded semicircular scallops on its right edge, straight left edge bordering the ivory sliver. Real subtly textured warm cream paper. No print, no blue ink, no pictorial design, no text, no figures, no film and no glue shade. True alpha in scallops and all around.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/paper-ivory.jpg",
+      "width": 1024,
+      "height": 1024,
+      "transparent": false,
+      "usage": "G/H 生成りの上質紙（texture）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Daylight, desaturated blue or natural ivory where specified.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 生成りの上質紙（texture）\n\nSquare seamless repeatable material, full bleed, edge-to-edge, flat and low contrast. No directional illumination gradient or cast shadow, no shapes or distinct focal point.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/bg-hero.jpg",
+      "width": 1290,
+      "height": 2796,
+      "transparent": false,
+      "usage": "H 淡い青灰色の空と雲",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Daylight, desaturated blue or natural ivory where specified.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 淡い青灰色の空と雲\nPhotographic powder blue grey summer sky with soft defocused clouds at mid and low edges. No buildings, land or leaves.\nTall portrait 9:19.5 full-bleed unobstructed mobile background with quiet central area; preserve essential design after minor side crop. Pure background, no foreground corner ornaments, mockup, frames or interface.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/envelope-stack.png",
+      "width": 1200,
+      "height": 885,
+      "transparent": true,
+      "usage": "H 重なった封筒と便箋（右上にエアメール縞のふた、下に縞、ふちは手漉き風）。写真の部分は透明",
+      "window": {
+        "x": 0.118333,
+        "y": 0.268927,
+        "w": 0.719167,
+        "h": 0.549153
+      },
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 重なった封筒と便箋（右上にエアメール縞のふた、下に縞、ふちは手漉き風）。写真の部分は透明\nWide 1.4:1 front-facing aligned ivory paper photo envelope frame stack, lightly deckle texture, back envelope flaps diagonal dusty navy blue and ivory air mail motif at upper right, thin border top and larger border bottom edged in faded blue cream stripes. Huge photo aperture is empty genuine transparent alpha. Exterior genuine alpha. No clip, stamp or tape included.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/clip-gold.png",
+      "width": 116,
+      "height": 320,
+      "transparent": true,
+      "usage": "H 金のクリップ",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Authentic small botanical or stationery subjects, fine real textures, warm ivory and natural daylight as specified. No extra decoration.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 金のクリップ\nOne single continuous length of very thin warm brass wire bent into two nested elongated oval loops with both open ends inside the outer oval, primitive rectangular oval plan with two rounded U ends. Draw exactly like an ordinary thin oval bent wire stationery fastener pictured as a tall narrow line, no plate, no case, no clamp, no lever, no folded sections, no sheet. Height about four times width, at a slight leftward slant. Visible skin of metal wire only, true alpha both inside all open loops and surrounding.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/postmark-gray.png",
+      "width": 640,
+      "height": 320,
+      "transparent": true,
+      "usage": "H 灰色の消印と波線（文字なし）",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 灰色の消印と波線（文字なし）\nOne faint gray postal cancellation circle with small airplane silhouette in middle and four fading wavy cancelling lines left, no writing or additional marks, isolated faded ink.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/tape-cream.png",
+      "width": 320,
+      "height": 50,
+      "transparent": true,
+      "usage": "H クリーム色のマスキングテープ",
+      "anchor": "top-left",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Authentic small botanical or stationery subjects, fine real textures, warm ivory and natural daylight as specified. No extra decoration.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): クリーム色のマスキングテープ\nA single already-torn FLAT short horizontal strip of creamy ivory slightly translucent washi tape, ragged torn ends, slight wrinkles. Entire shape is a thin narrow elongated flat rectangle, complete from left edge to right edge, facing camera. It is detached from any dispenser or spool. No roll, no coil, no loop, no circle, no paper, no background, no pattern. Transparent surrounding field.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/ticket-card.png",
+      "width": 1200,
+      "height": 839,
+      "transparent": true,
+      "usage": "H 角が内側にえぐれた二重線の紙（横幅の広い、数字の一覧用）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 角が内側にえぐれた二重線の紙（横幅の広い、数字の一覧用）\nLandscape 1.2:1 antique ivory paper card, clipped inward notched corners and fine grey gold double rule border, blank inside, no lettering, no sectional rules.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/ticket-card-tall.png",
+      "width": 1200,
+      "height": 1799,
+      "transparent": true,
+      "usage": "H 同じ意匠の縦長（ON REPEAT 用）",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 同じ意匠の縦長（ON REPEAT 用）\nVertical roughly 0.66:1 blank antique ivory paper card, clipped inward notched corners, ultra fine gray gold double-rule border all around. No lettering, symbols or perforated lines inside.\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    },
+    {
+      "file": "letter/babys-breath.png",
+      "width": 596,
+      "height": 640,
+      "transparent": true,
+      "usage": "H 右下のかすみ草",
+      "anchor": "bottom-right",
+      "prompt": "Create one new production asset for an original mobile theme. Theme palette and lighting: Blue-sky analog summer, neatly embossed thin natural warm ivory parchment, faded blue #528ec1, softly sunlit elegant postal stationery.\nObject specification (Japanese; uppercase UI labels only describe later placement and must never be rendered): 右下のかすみ草\n\nSingle standalone graphic, tightly frame the entire asset and leave a small margin. Actual transparent PNG alpha in the negative space. Soft elements fade naturally to alpha. No white matte, grey matte, solid field, floor or fake checker pattern; no hard rectangular background.\nDo not add any lettering, numbers, captions, watermarks, service logos, trademarks, people, hands, photos of people, album covers, unrelated objects, or extra decorative elements. The indicated visual element only."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">matsuru mark</title>
+  <desc id="desc">A central spark enshrined above an altar, framed by a quiet arch.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 122V119C20 64.36 55.36 20 100 20S180 64.36 180 119V122" fill="none" stroke="#292521" stroke-width="6"/>
+    <path d="M43 86H62M138 86H157" fill="none" stroke="#B64B31" stroke-width="4"/>
+    <path d="M100 43C111.5 58 119 68.5 119 81.5C119 93 110.5 102 100 102S81 93 81 81.5C81 68.5 88.5 58 100 43Z" fill="#B64B31" stroke="#B64B31"/>
+    <path d="M100 61 104 74 117 78 104 82 100 95 96 82 83 78 96 74Z" fill="#F8F5F0"/>
+    <path d="M66 123H134L126 149H74Z" fill="#292521" stroke="#292521"/>
+    <path d="M58 154H142L151 171H49Z" fill="#292521" stroke="#292521"/>
+    <path d="M39 178H161" fill="none" stroke="#B64B31" stroke-width="4"/>
+  </g>
+</svg>

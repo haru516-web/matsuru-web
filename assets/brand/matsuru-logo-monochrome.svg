@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="title desc">
+  <title id="title">matsuru monochrome logo</title>
+  <desc id="desc">Single-color version of the matsuru logo.</desc>
+  <defs>
+    <style>
+      .ink { fill: #292521; stroke: #292521; }
+      .wordmark { fill: #292521; font-family: "Bodoni Moda", "Bodoni MT", Didot, Georgia, serif; font-size: 80px; font-weight: 400; letter-spacing: 3px; }
+      .tagline { fill: #292521; font-family: "Shippori Mincho", "Yu Mincho", serif; font-size: 22px; letter-spacing: 3.5px; }
+    </style>
+  </defs>
+  <g transform="translate(30 40)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 122V119C20 64.36 55.36 20 100 20S180 64.36 180 119V122" fill="none" stroke="#292521" stroke-width="6"/>
+    <path d="M43 86H62M138 86H157" fill="none" stroke="#292521" stroke-width="4"/>
+    <path d="M100 43C111.5 58 119 68.5 119 81.5C119 93 110.5 102 100 102S81 93 81 81.5C81 68.5 88.5 58 100 43Z" class="ink"/>
+    <path d="M100 61 104 74 117 78 104 82 100 95 96 82 83 78 96 74Z" fill="#FFFFFF"/>
+    <path d="M66 123H134L126 149H74Z" class="ink"/>
+    <path d="M58 154H142L151 171H49Z" class="ink"/>
+    <path d="M39 178H161" fill="none" stroke="#292521" stroke-width="4"/>
+  </g>
+  <text x="271" y="158" class="wordmark">matsuru</text>
+  <text x="277" y="198" class="tagline">推しを、祀る。</text>
+</svg>
