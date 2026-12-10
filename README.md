@@ -27,7 +27,7 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 ## 注意
 
 - 見本画像の中の文字は「MATSURU」。ほかの綴りは使わない。
-- アプリは App Store に未公開。サイトのダウンロードボタンは「近日公開」。
+- アプリは App Store に未公開。公開前のサイトは、メール登録フォームを表示（`WAITLIST.md`）。
 - 価格は仮なので、サイトには書かない。
 - コピーなので、ここを直しても、アプリ側には反映されません。
 
@@ -52,8 +52,8 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 ## 公開前にやること
 
 1. **公開日の記入**：`legal/*.html` の黄色い印（`.todo`）を埋める。`terms.html` ほか。埋めたら `node tools/build-pages.mjs`。
-2. **App Store の URL**：公開後に `public/js/config.js` の `appStoreUrl` を入れる。ボタンが「App Store でダウンロード」に変わる。
-3. **ドメイン**：`SITE_URL=https://（実際のドメイン） node tools/build-pages.mjs` で、canonical・OGP・`sitemap.xml`・`robots.txt` に反映（今は仮の `https://matsuru.example`）。
-4. **プライバシーポリシーへの追記**：Google Fonts を読み込んでいるため、閲覧時に Google へ通信が発生する旨を `legal/privacy.html` に足す（または、フォントを `public/` に置いて自前配信にする）。
-5. **デプロイ**（まだ実行していません）：`npx wrangler pages deploy public --project-name matsuru`。
+2. **App Store の URL**：公開後に `public/js/config.js` の `appStoreUrl` を入れる。フォームが「App Store でダウンロード」ボタンに変わる。
+3. **ドメイン**：`SITE_URL=https://（実際のドメイン） node tools/build-pages.mjs` で、canonical・OGP・`sitemap.xml`・`robots.txt` に反映（今は `https://matsuru.mobby.online`）。
+4. **Google Fonts**：`legal/privacy.html` に追記済み。
+5. **デプロイ**（まだ実行していません）：`WAITLIST.md` の手順（`npx wrangler pages deploy`）。公開お知らせの登録・スプレッドシート連携の設定も同じ手順書。
 6. App Store Connect のサポート／マーケティング／プライバシー URL を、公開後の URL に合わせる（`reference/store-copy/app-store.md`）。

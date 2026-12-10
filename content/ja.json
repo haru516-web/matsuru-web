@@ -28,11 +28,21 @@
     }
   ],
   "cta": {
-    "soon": "近日公開",
-    "soonNote": "App Store で公開予定です。",
     "live": "App Store でダウンロード",
     "badge": "iPhone 用アプリ"
   },
+  "waitlist": {
+    "title": "公開したら、メールでお知らせします。",
+    "label": "メールアドレス",
+    "button": "登録する",
+    "note": "App Store で公開予定です。登録したアドレスは、公開のお知らせだけに使います。",
+    "agree": "登録すると、次の内容に同意したことになります：",
+    "agreeLink": "メールアドレスの取り扱い"
+  },
+  "sns": [
+    { "href": "https://www.instagram.com/matsuru_mobby/", "label": "Instagram" },
+    { "href": "https://x.com/matsuru_mobby", "label": "X" }
+  ],
   "hero": {
     "eyebrow": "iPhone アプリ",
     "lead": "ライブ、チェキ、音楽、手紙。推しとの思い出を記録して、気に入ったものをホームに飾る。スクリーンショットがそのまま、あなただけの作品になります。",

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://haru516-web.github.io/matsuru-web/sitemap.xml
+Sitemap: https://matsuru.mobby.online/sitemap.xml

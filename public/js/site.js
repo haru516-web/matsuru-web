@@ -2,16 +2,29 @@
   var cfg = window.MATSURU_CONFIG || {};
   var doc = document;
 
-  // ダウンロードボタン：appStoreUrl があればリンクに、なければ「近日公開」のまま
+  // appStoreUrl があれば App Store ボタン、なければメール登録フォーム
   if (cfg.appStoreUrl) {
-    doc.querySelectorAll('[data-cta]').forEach(function (a) {
-      a.href = cfg.appStoreUrl; a.removeAttribute('aria-disabled'); a.removeAttribute('role');
-      a.classList.add('is-live'); a.setAttribute('rel', 'noopener');
-      var l = a.querySelector('[data-cta-label]'); if (l) l.textContent = 'App Store でダウンロード';
-    });
-    doc.querySelectorAll('[data-cta-note]').forEach(function (n) { n.hidden = true; });
+    doc.querySelectorAll('[data-cta]').forEach(function (a) { a.href = cfg.appStoreUrl; a.hidden = false; });
+    doc.querySelectorAll('[data-waitlist]').forEach(function (f) { f.hidden = true; });
   } else {
-    doc.querySelectorAll('[data-cta]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); }); });
+    doc.querySelectorAll('[data-waitlist]').forEach(function (f) {
+      var input = f.querySelector('input[type="email"]'), button = f.querySelector('button'), status = f.querySelector('.wl-status');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        button.disabled = true; status.textContent = '送信しています…';
+        fetch(f.getAttribute('action'), {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ email: input.value, company: f.elements.company.value })
+        }).then(function (r) {
+          if (r.status === 400) throw new Error('email');
+          if (!r.ok) throw new Error('server');
+          f.classList.add('done'); status.textContent = '登録しました。公開したら、メールでお知らせします。';
+        }).catch(function (err) {
+          button.disabled = false;
+          status.textContent = err.message === 'email' ? 'メールアドレスを確認してください。' : '送信できませんでした。時間をおいて、もう一度お試しください。';
+        });
+      });
+    });
   }
 
   // デザイン一覧：主役型／整列型の切り替え

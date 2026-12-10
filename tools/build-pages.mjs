@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p) => path.join(R, 'public', ...p);
-const SITE_URL = process.env.SITE_URL || 'https://haru516-web.github.io/matsuru-web'; // 公開時にドメインを差し替える
+const SITE_URL = process.env.SITE_URL || 'https://matsuru.mobby.online'; // 公開先のドメイン
 const t = JSON.parse(readFileSync(path.join(R, 'content', 'ja.json'), 'utf8'));
 const TINT = {"gothic":"#6a5aa8","street":"#ff4d6d","ruby":"#c2234d","scrapbook":"#8fbce6","bloom":"#c8a2ec","graffiti":"#ff3b30","concrete":"#7f93b3","letter":"#86b6ea"};
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -51,12 +51,21 @@ const footer = root => `<footer class="site-footer">
 <a class="brand brand-small" href="${root}index.html">${mark(root)}<span class="brand-word">matsuru</span></a>
 <p class="footer-tag">${esc(t.site.tagline)}</p>
 <nav class="footer-links" aria-label="規約とサポート">${t.footer.links.map(l => `<a href="${root}${l.href}">${esc(l.label)}</a>`).join('')}</nav>
+<nav class="footer-links" aria-label="公式SNS">${t.sns.map(s => `<a href="${s.href}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('')}</nav>
 <p class="footer-note">${esc(t.footer.disclaimer)}<br>${esc(t.footer.apple)}</p>
 <p class="footer-note">${esc(t.footer.operator)}　${esc(t.footer.copy)}</p>
 </div>
 </footer>`;
 
-const cta = (extraClass = '') => `<a class="cta ${extraClass}" data-cta href="#" aria-disabled="true" role="link"><span class="cta-label" data-cta-label>${esc(t.cta.soon)}</span></a>`;
+// 公開前はメール登録フォーム。config.js に appStoreUrl を入れると、App Store ボタンに切り替わる。
+const cta = id => `<a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">${esc(t.cta.live)}</span></a>
+<form class="waitlist" data-waitlist method="post" action="api/waitlist">
+<label class="wl-title" for="${id}">${esc(t.waitlist.title)}</label>
+<div class="wl-row"><input id="${id}" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="${esc(t.waitlist.label)}"><button class="cta is-live" type="submit">${esc(t.waitlist.button)}</button></div>
+<input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="cta-note">${esc(t.waitlist.note)}<br>${esc(t.waitlist.agree)}<a href="legal/privacy.html#waitlist">${esc(t.waitlist.agreeLink)}</a></p>
+<p class="wl-status" role="status"></p>
+</form>`;
 
 const phone = (src, alt, cls = '', lazy = true, w = 640, h = 1219) => `<div class="phone ${cls}"><div class="phone-screen"><img src="${src}" width="${w}" height="${h}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"></div></div>`;
 
@@ -99,7 +108,7 @@ ${header('')}
 <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">${esc(t.hero.lead)}</p>
-<div class="hero-cta">${cta()}<p class="cta-note" data-cta-note>${esc(t.cta.soonNote)}</p></div>
+<div class="hero-cta">${cta('wl-hero')}</div>
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
@@ -167,7 +176,7 @@ ${t.faq.items.map(i => `<details class="reveal glass"><summary>${esc(i.q)}</summ
 <button class="altar" type="button" aria-label="${esc(t.altar.aria)}"><span class="altar-ring" aria-hidden="true"></span><img class="mark mark-large" src="img/brand/mark.webp" width="240" height="116" alt=""></button>
 <p class="altar-hint" aria-live="polite" data-altar-hint>${esc(t.altar.hint)}</p>
 <p class="closing-title">${esc(t.site.tagline)}</p>
-<div class="hero-cta">${cta()}<p class="cta-note" data-cta-note>${esc(t.cta.soonNote)}</p></div>
+<div class="hero-cta">${cta('wl-closing')}</div>
 </section>
 </main>
 ${footer('')}
