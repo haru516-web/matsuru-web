@@ -109,7 +109,6 @@ ${header('')}
 <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">${esc(t.hero.lead)}</p>
-<div class="hero-cta"><a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>${cta('wl-hero')}</div>
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
@@ -159,6 +158,10 @@ ${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${
 </section>
 
 <section class="section safe" id="${t.safe.id}" aria-labelledby="safe-title">
+<div class="home-actions" id="home-actions">
+<a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>
+${cta('wl-email')}
+</div>
 <div class="section-head reveal"><p class="eyebrow">${esc(t.safe.eyebrow)}</p><h2 id="safe-title">${esc(t.safe.title)}</h2></div>
 <ul class="safe-list">
 ${t.safe.items.map(i => `<li class="reveal glass" data-glare><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p></li>`).join('\n')}
@@ -177,7 +180,6 @@ ${t.faq.items.map(i => `<details class="reveal glass"><summary>${esc(i.q)}</summ
 <button class="altar" type="button" aria-label="${esc(t.altar.aria)}"><span class="altar-ring" aria-hidden="true"></span><img class="mark mark-large" src="img/brand/mark.webp" width="240" height="116" alt=""></button>
 <p class="altar-hint" aria-live="polite" data-altar-hint>${esc(t.altar.hint)}</p>
 <p class="closing-title">${esc(t.site.tagline)}</p>
-<div class="hero-cta">${cta('wl-closing')}</div>
 </section>
 </main>
 ${footer('')}

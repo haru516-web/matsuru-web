@@ -59,7 +59,10 @@ main { display: block; }
 .hero-title { font: 500 clamp(44px, 13vw, 92px)/1.18 var(--serif-ja); letter-spacing: .06em; margin: 0 0 22px; }
 .hero-title span { display: block; }
 .hero-lead { color: var(--sub); max-width: 30em; margin: 0 0 30px; }
-.hero-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 32px; margin: 0 0 48px; }
+@media (max-width: 720px) {
+  .home-actions { flex-direction: column; align-items: stretch; margin-bottom: 36px; }
+}
 .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 34px; border-radius: 999px; background: var(--btn-bg); color: var(--btn-ink); font: 500 16px/1 var(--serif-ja); letter-spacing: .1em; text-decoration: none; box-shadow: 0 14px 30px -16px rgba(41,37,33,.6); transition: transform .2s ease; }
 .cta[aria-disabled="true"] { background: transparent; color: var(--ink); border: 1px solid var(--ink); box-shadow: none; cursor: default; }
 .cta.is-live:hover { transform: translateY(-2px); }
@@ -127,7 +130,6 @@ main { display: block; }
 .closing { text-align: center; padding: 120px 20px 100px; }
 .mark-large { width: 72px; margin: 0 auto 18px; }
 .closing-title { font: 500 clamp(28px, 6vw, 44px)/1.4 var(--serif-ja); letter-spacing: .08em; margin: 0 0 28px; }
-.closing .hero-cta { align-items: center; }
 
 /* フッター */
 .site-footer { border-top: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 80%, transparent); }
@@ -213,8 +215,8 @@ h1, h2, h3, .closing-title, .hero-title { text-wrap: balance; }
   .js .hero-title .ln { display: block; overflow: hidden; padding: .06em 0; }
   .js .hero-title .ln > span { display: block; transform: translateY(110%); animation: rise 1.1s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: calc(var(--hd, 0s) + .1s); }
   .js .hero-title .ln:nth-child(2) > span { animation-delay: calc(var(--hd, 0s) + .3s); }
-  .js .hero .eyebrow, .js .hero-lead, .js .hero-cta { opacity: 0; transform: translateY(16px); animation: fade-up .9s ease forwards; }
-  .js .hero .eyebrow { animation-delay: calc(var(--hd, 0s) + 0s); } .js .hero-lead { animation-delay: calc(var(--hd, 0s) + .55s); } .js .hero-cta { animation-delay: calc(var(--hd, 0s) + .75s); }
+  .js .hero .eyebrow, .js .hero-lead { opacity: 0; transform: translateY(16px); animation: fade-up .9s ease forwards; }
+  .js .hero .eyebrow { animation-delay: calc(var(--hd, 0s) + 0s); } .js .hero-lead { animation-delay: calc(var(--hd, 0s) + .55s); }
   .splash-on { --hd: 3.6s; }
   @keyframes rise { to { transform: none; } }
   @keyframes fade-up { to { opacity: 1; transform: none; } }
@@ -538,7 +540,6 @@ main, .site-footer { position: relative; z-index: 1; }
   .hero-visual { min-height: 440px; margin-top: 8px; }
   .phone-front { width: min(58vw, 260px); } .phone-back { width: min(50vw, 230px); }
   .cta { min-height: 58px; width: 100%; max-width: 360px; font-size: 17px; }
-  .hero-cta { align-items: stretch; }
   .hero-chips li { font-size: 14.5px; }
   .showcase-stage { height: min(64svh, 560px); }
   .sc-arrow { width: 46px; height: 46px; font-size: 18px; }
@@ -559,7 +560,6 @@ main, .site-footer { position: relative; z-index: 1; }
 .altar.boom { animation: boom .7s cubic-bezier(.2,.8,.2,1); }
 @keyframes boom { 0% { transform: scale(1.35); } 100% { transform: scale(1); } }
 .altar-hint { text-align: center; margin: 0 0 24px; font-size: 15px; color: var(--sub); min-height: 1.6em; }
-.closing .hero-cta { align-items: center; }
 
 /* ===== v9: カードの現れ方いろいろ／ショーケースの見せ方 ===== */
 .value-list, .safe-list, .faq-list { perspective: 1100px; }
@@ -636,5 +636,4 @@ main, .site-footer { position: relative; z-index: 1; }
 .waitlist .cta-note a { color: var(--ink); text-underline-offset: 3px; }
 .wl-status { margin: 0; min-height: 1.6em; font-size: 14px; }
 .waitlist.done .wl-row, .waitlist.done .wl-title { display: none; }
-.closing .waitlist { text-align: center; }
 @media (max-width: 480px) { .wl-row input { flex-basis: 100%; } .wl-row .cta { width: 100%; } }

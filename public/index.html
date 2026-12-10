@@ -56,14 +56,6 @@
 <p class="eyebrow">iPhone アプリ</p>
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">ライブ、チェキ、音楽、手紙。推しとの思い出を記録して、気に入ったものをホームに飾る。スクリーンショットがそのまま、あなただけの作品になります。</p>
-<div class="hero-cta"><a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a><a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">App Store でダウンロード</span></a>
-<form class="waitlist" data-waitlist method="post" action="api/waitlist">
-<label class="wl-title" for="wl-hero">公開したら、メールでお知らせします。</label>
-<div class="wl-row"><input id="wl-hero" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="メールアドレス"><button class="cta is-live" type="submit">登録する</button></div>
-<input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="cta-note">App Store で公開予定です。登録したアドレスは、公開のお知らせだけに使います。<br>登録すると、次の内容に同意したことになります：<a href="legal/privacy.html#waitlist">メールアドレスの取り扱い</a></p>
-<p class="wl-status" role="status"></p>
-</form></div>
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
@@ -115,6 +107,17 @@
 </section>
 
 <section class="section safe" id="safe" aria-labelledby="safe-title">
+<div class="home-actions" id="home-actions">
+<a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>
+<a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">App Store でダウンロード</span></a>
+<form class="waitlist" data-waitlist method="post" action="api/waitlist">
+<label class="wl-title" for="wl-email">公開したら、メールでお知らせします。</label>
+<div class="wl-row"><input id="wl-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="メールアドレス"><button class="cta is-live" type="submit">登録する</button></div>
+<input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="cta-note">App Store で公開予定です。登録したアドレスは、公開のお知らせだけに使います。<br>登録すると、次の内容に同意したことになります：<a href="legal/privacy.html#waitlist">メールアドレスの取り扱い</a></p>
+<p class="wl-status" role="status"></p>
+</form>
+</div>
 <div class="section-head reveal"><p class="eyebrow">安心して使える</p><h2 id="safe-title">思い出は、あなたのもの。</h2></div>
 <ul class="safe-list">
 <li class="reveal glass" data-glare><h3>端末の中に保存</h3><p>記録は、基本的にあなたの端末の中に保存されます。</p></li>
@@ -140,14 +143,6 @@
 <button class="altar" type="button" aria-label="長押しで、火花を灯す"><span class="altar-ring" aria-hidden="true"></span><img class="mark mark-large" src="img/brand/mark.webp" width="240" height="116" alt=""></button>
 <p class="altar-hint" aria-live="polite" data-altar-hint>長押しで、火花を灯す。</p>
 <p class="closing-title">推しを、祀る。</p>
-<div class="hero-cta"><a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">App Store でダウンロード</span></a>
-<form class="waitlist" data-waitlist method="post" action="api/waitlist">
-<label class="wl-title" for="wl-closing">公開したら、メールでお知らせします。</label>
-<div class="wl-row"><input id="wl-closing" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="メールアドレス"><button class="cta is-live" type="submit">登録する</button></div>
-<input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="cta-note">App Store で公開予定です。登録したアドレスは、公開のお知らせだけに使います。<br>登録すると、次の内容に同意したことになります：<a href="legal/privacy.html#waitlist">メールアドレスの取り扱い</a></p>
-<p class="wl-status" role="status"></p>
-</form></div>
 </section>
 </main>
 <footer class="site-footer">
