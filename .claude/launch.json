@@ -8,6 +8,19 @@
         "tools/serve.mjs"
       ],
       "port": 4173
+    },
+    {
+      "name": "pages",
+      "runtimeExecutable": "npx.cmd",
+      "runtimeArgs": [
+        "--no-install",
+        "wrangler",
+        "pages",
+        "dev",
+        "--port",
+        "8788"
+      ],
+      "port": 8788
     }
   ]
 }

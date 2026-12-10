@@ -56,7 +56,7 @@ iPhone アプリ「matsuru」の公式サイト（ランディングページ＋
 
 ## 技術・制約
 
-- **静的サイト。** ビルドが要らない素の HTML/CSS/最小限の JS を基本に、必要なら Astro など軽いものでもよい。ホスティングは Vercel。**デプロイはしない**（コードだけ用意する）。
+- **静的サイト。** ビルドが要らない素の HTML/CSS/最小限の JS を基本に、必要なら Astro など軽いものでもよい。ホスティングは Vercel（メール登録の受付だけ Cloudflare）。**デプロイはしない**（コードだけ用意する）。
 - 画像は WebP を優先し、`width`/`height` と `loading="lazy"` を付ける。素材が大きい（`assets/themes` は約24MB）ので、使うものだけ最適化してコピーする。
 - アクセシビリティ：コントラスト、`alt`、フォーカス表示、見出し階層、ライト／ダーク。
 - SEO／共有：`title`、`description`、OGP 画像（1200×630）、`favicon`（`assets/app-icon/favicon.png`）、`robots.txt`、`sitemap.xml`、構造化データ（`SoftwareApplication`。価格・評価は入れない）。
