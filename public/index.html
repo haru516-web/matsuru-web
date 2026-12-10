@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="css/site.css">
 <script>(function(){if(new URLSearchParams(location.search).has('splash'))document.documentElement.classList.add('splash-on');document.documentElement.classList.add('js');})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"matsuru","applicationCategory":"LifestyleApplication","operatingSystem":"iOS","description":"推しとの思い出を、写真や使った時間・金額といっしょに記録して、ホームに飾る iPhone アプリ「matsuru」。広告も追跡もありません。","inLanguage":"ja","image":"https://matsuru.mobby.online/og-image.png","url":"https://matsuru.mobby.online/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"記録は、どこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"ログインしない場合、記録はお使いの端末の中にだけ保存されます。ログインすると、運営者のサーバーに写真を保存する仕組みを使えます（現在は、順次対応を進めています）。端末の故障や機種変更に備えた、記録全体のバックアップ機能は、準備中です。"}},{"@type":"Question","name":"機種変更したら、記録は引き継げますか？","acceptedAnswer":{"@type":"Answer","text":"現時点では、記録は端末内に保存されるため、機種変更時の引き継ぎはできません。バックアップ機能の提供を始めたときに、サポートページでお知らせします。"}},{"@type":"Question","name":"サブスクリプションを解約するには？","acceptedAnswer":{"@type":"Answer","text":"iPhone の「設定」→ 一番上の自分の名前 →「サブスクリプション」→ matsuru →「サブスクリプションをキャンセルする」から行えます。解約しても、支払い済みの期間の終了まで利用できます。"}},{"@type":"Question","name":"購入したホームデザインが、使えなくなりました","acceptedAnswer":{"@type":"Answer","text":"アプリの購入画面にある「購入を復元」をお試しください（同じ Apple ID が必要です）。それでも直らない場合は、サポートまでご連絡ください。"}},{"@type":"Question","name":"アカウントや、保存したデータを削除したいです","acceptedAnswer":{"@type":"Answer","text":"アプリの「設定」→「アカウント」から、アカウントの削除ができます。削除すると、運営者のサーバーに保存されたデータが消え、元に戻せません。端末内の記録は、アプリを削除すると消えます。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"記録は、どこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"ログインしない場合、記録・写真・設定は端末内だけに保存されます。Appleでサインインすると、記録・設定と写真がサーバーへ自動バックアップされます。写真は1アカウント1,000枚までで、上限を超えた写真は端末に残ります。"}},{"@type":"Question","name":"機種変更したら、記録は引き継げますか？","acceptedAnswer":{"@type":"Answer","text":"機種変更の前に、「設定」→「アカウント」で「Appleでサインイン」して、「最後のバックアップ」の日時を確認してください。新しい端末では、最初の画面の「前の記録を戻す」から同じ Apple ID でサインインすると、バックアップ済みの記録・設定・写真が戻ります。写真は1,000枚までです。上限を超えた写真と、サインインせずに残した記録は、matsuru のバックアップからは戻せません。購入したデザインやサブスクリプションは「購入を復元」で戻ります。"}},{"@type":"Question","name":"サブスクリプションを解約するには？","acceptedAnswer":{"@type":"Answer","text":"iPhone の「設定」→ 一番上の自分の名前 →「サブスクリプション」→ matsuru →「サブスクリプションをキャンセルする」から行えます。解約しても、支払い済みの期間の終了まで利用できます。"}},{"@type":"Question","name":"購入したホームデザインが、使えなくなりました","acceptedAnswer":{"@type":"Answer","text":"アプリの購入画面にある「購入を復元」をお試しください（同じ Apple ID が必要です）。それでも直らない場合は、サポートまでご連絡ください。"}},{"@type":"Question","name":"アカウントや、保存したデータを削除したいです","acceptedAnswer":{"@type":"Answer","text":"アプリの「設定」→「アカウント」から、アカウントの削除ができます。削除すると、運営者のサーバーに保存されたデータが消え、元に戻せません。端末内の記録は、アプリを削除すると消えます。"}}]}</script>
 </head>
 <body class="home">
 <a class="skip" href="#main">本文へ移動</a>
@@ -113,7 +113,7 @@
 </div>
 </div>
 </div>
-<p class="plan reveal glass">無料では、基本の4種と、推し1人を使えます。はじめの1か月は、すべてのデザインを無料でお試しできます。そのあとは、サブスクリプション（すべてのデザインと、推しの登録がし放題）か、デザインごとの買い切りを選べます。料金は、App Store の購入画面に表示されます。</p>
+<p class="plan reveal glass">無料では、基本の4種と、推し1人を使えます。はじめの1か月は、すべてのデザインを無料でお試しできます。そのあとは、サブスクリプション（すべてのデザインと、推しの登録がし放題）か、デザインと並べ方の組み合わせごとの買い切りを選べます。料金は、App Store の購入画面に表示されます。</p>
 </section>
 
 <section class="section safe" id="safe" aria-labelledby="safe-title">
@@ -130,7 +130,7 @@
 </div>
 <div class="section-head reveal"><p class="eyebrow">安心して使える</p><h2 id="safe-title">思い出は、あなたのもの。</h2></div>
 <ul class="safe-list">
-<li class="reveal glass" data-glare><h3>端末の中に保存</h3><p>記録は、基本的にあなたの端末の中に保存されます。</p></li>
+<li class="reveal glass" data-glare><h3>端末とサーバーに保存</h3><p>ログインしない場合は端末内だけに保存。Appleでサインインすると、記録・設定と写真（1,000枚まで）がサーバーへ自動バックアップされます。</p></li>
 <li class="reveal glass" data-glare><h3>広告も、追跡もなし</h3><p>広告を表示せず、他のアプリやサイトをまたいだ追跡もしません。</p></li>
 <li class="reveal glass" data-glare><h3>Apple でサインイン</h3><p>ログインは任意。名前もメールアドレスも取得しません。</p></li>
 <li class="reveal glass" data-glare><h3>金額は伏せて表示</h3><p>使った金額は、画面で伏せて見せることができます。</p></li>
@@ -140,8 +140,8 @@
 <section class="section faq" id="faq" aria-labelledby="faq-title">
 <div class="section-head reveal"><p class="eyebrow">よくある質問</p><h2 id="faq-title">はじめる前に。</h2></div>
 <div class="faq-list">
-<details class="reveal glass"><summary>記録は、どこに保存されますか？</summary><p>ログインしない場合、記録はお使いの端末の中にだけ保存されます。ログインすると、運営者のサーバーに写真を保存する仕組みを使えます（現在は、順次対応を進めています）。端末の故障や機種変更に備えた、記録全体のバックアップ機能は、準備中です。</p></details>
-<details class="reveal glass"><summary>機種変更したら、記録は引き継げますか？</summary><p>現時点では、記録は端末内に保存されるため、機種変更時の引き継ぎはできません。バックアップ機能の提供を始めたときに、サポートページでお知らせします。</p></details>
+<details class="reveal glass"><summary>記録は、どこに保存されますか？</summary><p>ログインしない場合、記録・写真・設定は端末内だけに保存されます。Appleでサインインすると、記録・設定と写真がサーバーへ自動バックアップされます。写真は1アカウント1,000枚までで、上限を超えた写真は端末に残ります。</p></details>
+<details class="reveal glass"><summary>機種変更したら、記録は引き継げますか？</summary><p>機種変更の前に、「設定」→「アカウント」で「Appleでサインイン」して、「最後のバックアップ」の日時を確認してください。新しい端末では、最初の画面の「前の記録を戻す」から同じ Apple ID でサインインすると、バックアップ済みの記録・設定・写真が戻ります。写真は1,000枚までです。上限を超えた写真と、サインインせずに残した記録は、matsuru のバックアップからは戻せません。購入したデザインやサブスクリプションは「購入を復元」で戻ります。</p></details>
 <details class="reveal glass"><summary>サブスクリプションを解約するには？</summary><p>iPhone の「設定」→ 一番上の自分の名前 →「サブスクリプション」→ matsuru →「サブスクリプションをキャンセルする」から行えます。解約しても、支払い済みの期間の終了まで利用できます。</p></details>
 <details class="reveal glass"><summary>購入したホームデザインが、使えなくなりました</summary><p>アプリの購入画面にある「購入を復元」をお試しください（同じ Apple ID が必要です）。それでも直らない場合は、サポートまでご連絡ください。</p></details>
 <details class="reveal glass"><summary>アカウントや、保存したデータを削除したいです</summary><p>アプリの「設定」→「アカウント」から、アカウントの削除ができます。削除すると、運営者のサーバーに保存されたデータが消え、元に戻せません。端末内の記録は、アプリを削除すると消えます。</p></details>
