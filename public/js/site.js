@@ -216,11 +216,7 @@
 
   function showExperienceInvite() {
     var dialog = doc.getElementById('experience-invite');
-    if (!dialog || !dialog.showModal || location.hash) return;
-    try {
-      if (sessionStorage.getItem('matsuru-experience-invite')) return;
-      sessionStorage.setItem('matsuru-experience-invite', '1');
-    } catch (e) {}
+    if (!dialog || !dialog.showModal) return;
     dialog.showModal();
   }
 
