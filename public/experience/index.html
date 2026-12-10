@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Shippori+Mincho:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/experience.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&display=swap"><link rel="stylesheet" href="../css/experience.css">
 </head>
 <body class="experience">
 <a class="skip" href="#main">本文へ移動</a>
@@ -45,8 +45,11 @@
     <section class="experience-editor" aria-label="ホーム画面の編集">
       <div data-panel="0">
         <h2 class="editor-title" tabindex="-1">ホームのデザインを選ぶ</h2>
+        <div class="layout-options" role="group" aria-label="ホーム画面の配置">
+          <button type="button" data-layout="hero" aria-pressed="true">主役型</button><button type="button" data-layout="grid" aria-pressed="false">整列型</button>
+        </div>
         <div class="theme-options" role="group" aria-label="デザイン">
-          <button type="button" data-theme="gothic" aria-pressed="true"><span class="theme-swatch" style="--sample:url('../img/experience/gothic.webp')" aria-hidden="true"></span><span>月夜</span></button><button type="button" data-theme="street" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/street.webp')" aria-hidden="true"></span><span>ストリート</span></button><button type="button" data-theme="ruby" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/ruby.webp')" aria-hidden="true"></span><span>ルビー</span></button><button type="button" data-theme="scrapbook" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/scrapbook.webp')" aria-hidden="true"></span><span>手帳</span></button><button type="button" data-theme="bloom" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/bloom.webp')" aria-hidden="true"></span><span>花とレース</span></button><button type="button" data-theme="graffiti" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/graffiti.webp')" aria-hidden="true"></span><span>グラフィティ</span></button><button type="button" data-theme="concrete" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/concrete.webp')" aria-hidden="true"></span><span>コンクリート</span></button><button type="button" data-theme="letter" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/letter.webp')" aria-hidden="true"></span><span>エアメール</span></button>
+          <button type="button" data-theme="gothic" aria-pressed="true"><span class="theme-swatch" aria-hidden="true"></span><span>月夜</span></button><button type="button" data-theme="street" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>ストリート</span></button><button type="button" data-theme="ruby" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>ルビー</span></button><button type="button" data-theme="scrapbook" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>手帳</span></button><button type="button" data-theme="bloom" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>花とレース</span></button><button type="button" data-theme="graffiti" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>グラフィティ</span></button><button type="button" data-theme="concrete" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>コンクリート</span></button><button type="button" data-theme="letter" aria-pressed="false"><span class="theme-swatch" aria-hidden="true"></span><span>エアメール</span></button>
         </div>
       </div>
       <div data-panel="1" hidden>
@@ -59,6 +62,7 @@
   <label for="photo-favorite" class="exp-button exp-small" data-upload-label>選ぶ</label>
   <button type="button" class="exp-remove" aria-label="お気に入りの写真を削除" hidden>削除</button>
 </div>
+        <label class="oshi-name" for="oshi-name">推しの名前（任意）<input type="text" id="oshi-name" maxlength="40" placeholder="推し"></label>
       </div>
       <div data-panel="2" hidden>
         <h2 class="editor-title" tabindex="-1">好きな曲を飾る</h2>
@@ -73,6 +77,7 @@
       <div data-panel="3" hidden>
         <h2 class="editor-title" tabindex="-1">思い出をチェキにする</h2>
         <p class="editor-help">写真を3枚まで飾れます。「チェキ 1」からまとめて選ぶこともできます。</p>
+        <p class="editor-help" id="cheki-layout-note" hidden>このデザインはアプリと同じく、ホームに先頭のチェキ1枚を表示します。</p>
         <div class="cheki-uploads"><div class="upload-row" data-photo="0">
   <img class="upload-thumb" alt="" hidden>
   <div class="upload-copy"><strong>チェキ 1</strong><span data-filename>未追加</span></div>
@@ -108,6 +113,7 @@
     </section>
     <figure class="experience-preview" id="home-preview" tabindex="-1">
       <figcaption>ホーム画面のプレビュー</figcaption>
+      <p id="preview-status" role="status" class="editor-status" hidden></p>
       <div class="preview-frame">
         <canvas id="experience-card" width="1080" height="1920" aria-label="選んだデザインで写真、曲、チェキを飾ったホーム画面"></canvas>
         <a id="preview-music-link" hidden target="_blank" rel="noopener noreferrer"></a>

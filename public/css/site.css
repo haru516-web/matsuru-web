@@ -69,6 +69,19 @@ main { display: block; }
 .cta-experience { gap: 12px; color: var(--ink); background: var(--glass); border: 1px solid var(--line); box-shadow: none; }
 .cta-experience:hover { border-color: var(--accent); }
 .cta-experience span { display: inline; }
+.experience-invite {
+  width: min(calc(100% - 28px), 530px); max-height: calc(100% - 28px);
+  padding: clamp(16px, 4vw, 30px); border: 1px solid var(--line); border-radius: 24px;
+  color: var(--ink); background: var(--bg); box-shadow: 0 22px 70px #16111959;
+}
+.experience-invite[open] { display: grid; grid-template-columns: minmax(82px, .36fr) minmax(0, 1fr); gap: clamp(14px, 4vw, 25px); align-items: center; }
+.experience-invite::backdrop { background: #19121c9e; }
+html:has(.experience-invite[open]) { overflow: hidden; }
+.invite-home { width: 100%; border: 1px solid var(--line); border-radius: 10px; }
+.invite-copy h2 { margin: 0 0 8px; font: 600 clamp(18px, 4.8vw, 27px)/1.45 var(--serif-ja); }
+.invite-copy p { margin: 0 0 14px; font-size: 14px; color: var(--sub); }
+.invite-copy .cta { min-height: 44px; padding-inline: 15px; font-size: 13px; }
+.invite-close { margin-top: 8px; padding: 8px; border: 0; background: transparent; color: var(--sub); font: 13px/1.4 var(--sans); text-decoration: underline; cursor: pointer; }
 .cta-note { margin: 0; font-size: 13px; color: var(--sub); }
 .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 440px; }
 .hero-visual .phone { position: absolute; }

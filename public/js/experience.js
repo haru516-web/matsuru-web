@@ -1,4 +1,4 @@
-import { drawCard } from './experience-card.js';
+import { cardFontsReady, drawCard } from './experience-card.js';
 import { fetchMusic } from './experience-music.js';
 
 const $ = selector => document.querySelector(selector);
@@ -8,6 +8,10 @@ const workspace = $('.experience-workspace');
 const panels = $$('[data-panel]');
 const steps = $$('[data-step]');
 const themeButtons = $$('[data-theme]');
+const layoutButtons = $$('[data-layout]');
+const previewStatus = $('#preview-status');
+const chekiNote = $('#cheki-layout-note');
+const nameInput = $('#oshi-name');
 const photoRows = $$('[data-photo]');
 const musicForm = $('#experience-music');
 const musicInput = $('#music-url');
@@ -24,9 +28,12 @@ const download = $('#export-download');
 const nativeShare = $('#export-share');
 
 const photos = new Map();
-const state = { theme: themeButtons[0].dataset.theme, texture: null, music: null };
+const state = { theme: themeButtons[0].dataset.theme, layout: layoutButtons[0].dataset.layout, music: null };
+const imageCache = new Map();
+const designCache = new Map();
 let currentStep = 0;
-let textureReady;
+let currentDesign;
+let designAttempt = 0;
 let loadingPhotos = false;
 let loadingMusic = false;
 let exportImage;
@@ -43,24 +50,78 @@ function loadImage(src) {
 }
 
 function render() {
-  drawCard(canvas, {
-    ...state,
+  if (!currentDesign) return;
+  const hit = drawCard(canvas, {
+    ...currentDesign,
+    music: state.music,
+    name: nameInput.value.trim() || '推し',
     favorite: photos.get('favorite')?.image,
-    cheki: ['0', '1', '2'].map(key => photos.get(key)?.image)
+    cheki: ['0', '1', '2'].map(key => photos.get(key)?.image).filter(Boolean)
+  });
+  musicLink.hidden = !hit;
+  if (hit) {
+    for (const [property, part] of Object.entries(hit)) musicLink.style[property] = part * 100 + '%';
+  }
+}
+
+function cached(cache, key, load) {
+  if (!cache.has(key)) cache.set(key, load().catch(error => {
+    cache.delete(key);
+    throw error;
+  }));
+  return cache.get(key);
+}
+
+function loadDesign(key) {
+  return cached(designCache, key, async () => {
+    const url = new URL(`../data/experience/${key}.json`, import.meta.url);
+    const response = await fetch(url);
+    if (!response.ok) throw new Error('ホームデザインを読み込めませんでした');
+    const design = await response.json();
+    const keys = [...Object.keys(design.imageInfo), 'mark'];
+    const assets = await Promise.all(keys.map(async key => {
+      const image = await cached(imageCache, key, () => loadImage(new URL(`../img/experience/${key}.webp`, import.meta.url)));
+      return [key, image];
+    }));
+    return { design, assets: Object.fromEntries(assets) };
   });
 }
 
-function chooseTheme(key) {
-  state.theme = key;
-  state.texture = null;
-  for (const button of themeButtons) button.setAttribute('aria-pressed', button.dataset.theme === key);
-  render();
-  const texture = new URL(`../img/experience/${key}.webp`, import.meta.url);
-  textureReady = loadImage(texture).then(image => {
-    if (state.theme !== key) return;
-    state.texture = image;
+async function chooseDesign(theme, layout) {
+  const attempt = ++designAttempt;
+  state.theme = theme;
+  state.layout = layout;
+  currentDesign = undefined;
+  musicLink.hidden = true;
+  canvas.setAttribute('aria-busy', 'true');
+  previewStatus.hidden = false;
+  previewStatus.textContent = 'デザインを読み込んでいます…';
+  updateControls();
+  for (const button of layoutButtons) button.setAttribute('aria-pressed', button.dataset.layout === layout);
+  for (const button of themeButtons) {
+    const key = button.dataset.theme;
+    button.setAttribute('aria-pressed', key === theme);
+    button.querySelector('.theme-swatch').style.setProperty('--sample', `url("../img/previews/${key}-${layout}.webp")`);
+  }
+  chekiNote.hidden = layout !== 'hero' || !['bloom', 'scrapbook', 'letter'].includes(theme);
+  try {
+    const design = await loadDesign(`${theme}-${layout}`);
+    if (attempt !== designAttempt) return;
+    currentDesign = design;
     render();
-  }).catch(() => {});
+    previewStatus.hidden = true;
+    previewStatus.textContent = '';
+  } catch (error) {
+    if (attempt !== designAttempt) return;
+    currentDesign = undefined;
+    previewStatus.textContent = 'デザインを表示できませんでした。選び直してお試しください。';
+    console.error(error);
+  } finally {
+    if (attempt === designAttempt) {
+      canvas.removeAttribute('aria-busy');
+      updateControls();
+    }
+  }
 }
 
 function updateControls() {
@@ -68,7 +129,7 @@ function updateControls() {
   next.hidden = currentStep === 4;
   next.textContent = currentStep === 3 ? '完成を見る' : '次へ';
   share.hidden = currentStep !== 4;
-  share.disabled = loadingMusic || loadingPhotos;
+  share.disabled = loadingMusic || loadingPhotos || !currentDesign;
 }
 
 function showStep(step) {
@@ -87,7 +148,9 @@ function showStep(step) {
   }
 }
 
-for (const button of themeButtons) button.addEventListener('click', () => chooseTheme(button.dataset.theme));
+for (const button of themeButtons) button.addEventListener('click', () => chooseDesign(button.dataset.theme, state.layout));
+for (const button of layoutButtons) button.addEventListener('click', () => chooseDesign(state.theme, button.dataset.layout));
+nameInput.addEventListener('input', render);
 for (const button of steps) button.addEventListener('click', () => showStep(Number(button.dataset.step)));
 back.addEventListener('click', () => showStep(currentStep - 1));
 next.addEventListener('click', () => showStep(currentStep + 1));
@@ -170,7 +233,7 @@ for (const [index, row] of photoRows.entries()) {
 
 function setMusic(music) {
   state.music = music;
-  musicLink.hidden = !music;
+  if (!music) musicLink.hidden = true;
   removeMusic.hidden = !music;
   if (music) {
     musicLink.href = music.url;
@@ -239,8 +302,9 @@ share.addEventListener('click', async () => {
   dialog.showModal();
   exportStatus.textContent = '画像を準備しています…';
   try {
-    await textureReady;
+    await cardFontsReady;
     if (!dialog.open || attempt !== exportAttempt) return;
+    render();
     const image = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
     if (!dialog.open || attempt !== exportAttempt) return;
     if (!image) throw new Error('PNG creation');
@@ -276,6 +340,6 @@ dialog.addEventListener('close', () => {
   download.removeAttribute('href');
 });
 
-chooseTheme(state.theme);
-document.fonts?.ready.then(render);
+chooseDesign(state.theme, state.layout);
+cardFontsReady.then(render);
 workspace.hidden = false;

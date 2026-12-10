@@ -214,11 +214,20 @@
     addEventListener('pointermove', function (e) { var s = doc.documentElement.style; s.setProperty('--mx0', e.clientX + 'px'); s.setProperty('--my0', e.clientY + 'px'); }, { passive: true });
   }
 
+  function showExperienceInvite() {
+    var dialog = doc.getElementById('experience-invite');
+    if (!dialog || !dialog.showModal || location.hash) return;
+    try {
+      if (sessionStorage.getItem('matsuru-experience-invite')) return;
+      sessionStorage.setItem('matsuru-experience-invite', '1');
+    } catch (e) {}
+    dialog.showModal();
+  }
+
   // スプラッシュ（reference/app-code/Splash.tsx のタイミングを移植）
   var root = doc.documentElement, sp = doc.getElementById('splash');
   if (!sp) return;
-  if (!root.classList.contains('splash-on')) { sp.remove(); return; }
-  try { sessionStorage.setItem('matsuru-splash', '1'); } catch (e) {}
+  if (!root.classList.contains('splash-on')) { sp.remove(); showExperienceInvite(); return; }
   var WHITE_HOLD = 300, SHRINK = 1100, ARC_AT = WHITE_HOLD + SHRINK + 150, ARC_MS = 900;
   var TEXT_AT = ARC_AT + ARC_MS + 80, STAGGER = 95, LETTER = 420, HOLD = 500, FADE = 400;
   var finished = false, timers = [];
@@ -227,7 +236,7 @@
     if (finished) return; finished = true;
     timers.forEach(clearTimeout);
     sp.classList.add('out');
-    setTimeout(function () { root.classList.remove('splash-on'); sp.remove(); }, FADE + 20);
+    setTimeout(function () { root.classList.remove('splash-on'); sp.remove(); showExperienceInvite(); }, FADE + 20);
   }
   sp.addEventListener('click', finish);
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') finish(); });

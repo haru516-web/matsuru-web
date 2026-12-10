@@ -50,6 +50,8 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 
 ホーム画面体験は `/experience/` です。写真はブラウザ内で処理し、曲名とジャケットは音楽サービスの公開APIから直接取得します。画像共有には、HTTPS または localhost で開き、端末の共有機能に対応したブラウザを使います。
 
+ホーム体験の16デザインは iOS アプリの JSX と画像素材から書き出します。アプリ側のデザインを更新したら、Web 側で `npm install --prefix tools` を実行し、`node tools/build-experience-designs.mjs D:/matsuri/matsuru-app` で画像と配置データを再生成します。TypeScript はアプリ側にインストールされているものを使います。
+
 **規約を直すときは `legal/` の原本を直して `build-pages.mjs` を実行**（`public/legal/` を直接直さない）。
 
 ## 公開前にやること

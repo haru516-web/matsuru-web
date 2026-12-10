@@ -8,12 +8,12 @@ const upload = (key, label) => `<div class="upload-row" data-photo="${key}">
   <button type="button" class="exp-remove" aria-label="${label}を削除" hidden>削除</button>
 </div>`;
 
-export function experiencePage({ head, header, footer, designs, esc }) {
+export function experiencePage({ head, header, footer, designs, modes, esc }) {
   const root = '../';
   const title = 'ホーム画面をつくる';
   return `<!doctype html>
 <html lang="ja">
-${head({ root, title: `${title} | matsuru`, description: 'お気に入りの写真、曲、チェキを飾って、matsuruのホーム画面づくりを体験。完成したホームは画像で保存・共有できます。', canonical: '/experience/', extra: '<link rel="stylesheet" href="../css/experience.css">' })}
+${head({ root, title: `${title} | matsuru`, description: 'お気に入りの写真、曲、チェキを飾って、matsuruのホーム画面づくりを体験。完成したホームは画像で保存・共有できます。', canonical: '/experience/', extra: '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&display=swap"><link rel="stylesheet" href="../css/experience.css">' })}
 <body class="experience">
 <a class="skip" href="#main">本文へ移動</a>
 ${header(root)}
@@ -30,14 +30,18 @@ ${header(root)}
     <section class="experience-editor" aria-label="ホーム画面の編集">
       <div data-panel="0">
         ${heading('ホームのデザインを選ぶ')}
+        <div class="layout-options" role="group" aria-label="ホーム画面の配置">
+          ${modes.map((mode, index) => `<button type="button" data-layout="${mode.key}" aria-pressed="${index === 0}">${esc(mode.label)}</button>`).join('')}
+        </div>
         <div class="theme-options" role="group" aria-label="デザイン">
-          ${designs.map((theme, index) => `<button type="button" data-theme="${theme.key}" aria-pressed="${index === 0}"><span class="theme-swatch" style="--sample:url('../img/experience/${theme.key}.webp')" aria-hidden="true"></span><span>${esc(theme.name)}</span></button>`).join('')}
+          ${designs.map((theme, index) => `<button type="button" data-theme="${theme.key}" aria-pressed="${index === 0}"><span class="theme-swatch" aria-hidden="true"></span><span>${esc(theme.name)}</span></button>`).join('')}
         </div>
       </div>
       <div data-panel="1" hidden>
         ${heading('一番お気に入りの写真を飾る')}
         <p class="editor-help">ホームのいちばん大きな枠に飾る、推しの写真を1枚選んでください。</p>
         ${upload('favorite', 'お気に入りの写真')}
+        <label class="oshi-name" for="oshi-name">推しの名前（任意）<input type="text" id="oshi-name" maxlength="40" placeholder="推し"></label>
       </div>
       <div data-panel="2" hidden>
         ${heading('好きな曲を飾る')}
@@ -52,6 +56,7 @@ ${header(root)}
       <div data-panel="3" hidden>
         ${heading('思い出をチェキにする')}
         <p class="editor-help">写真を3枚まで飾れます。「チェキ 1」からまとめて選ぶこともできます。</p>
+        <p class="editor-help" id="cheki-layout-note" hidden>このデザインはアプリと同じく、ホームに先頭のチェキ1枚を表示します。</p>
         <div class="cheki-uploads">${[0, 1, 2].map(index => upload(String(index), `チェキ ${index + 1}`)).join('')}</div>
       </div>
       <div data-panel="4" hidden>
@@ -69,6 +74,7 @@ ${header(root)}
     </section>
     <figure class="experience-preview" id="home-preview" tabindex="-1">
       <figcaption>ホーム画面のプレビュー</figcaption>
+      <p id="preview-status" role="status" class="editor-status" hidden></p>
       <div class="preview-frame">
         <canvas id="experience-card" width="1080" height="1920" aria-label="選んだデザインで写真、曲、チェキを飾ったホーム画面"></canvas>
         <a id="preview-music-link" hidden target="_blank" rel="noopener noreferrer"></a>

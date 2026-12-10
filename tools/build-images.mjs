@@ -1,16 +1,11 @@
 // public/img 用の画像を assets/ から作る。実行: cd tools && npm run images
 import sharp from 'sharp';
-import { mkdirSync, readdirSync } from 'node:fs';
+import { readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const A = (...p) => path.join(R, 'assets', ...p), O = (...p) => path.join(R, 'public', ...p);
 const names = ['gothic','street','ruby','scrapbook','bloom','graffiti','concrete','letter'];
-mkdirSync(O('img', 'experience'), { recursive: true });
-for (const name of names) {
-  await sharp(A('themes', name, 'bg-hero.jpg')).resize(540, 960, { fit: 'cover' })
-    .webp({ quality: 76 }).toFile(O('img', 'experience', `${name}.webp`));
-}
 for (const n of names) for (const k of ['hero','grid']) {
   const info = await sharp(A('home-previews', `${n}-${k}.webp`)).resize({ width: 640 }).webp({ quality: 82 }).toFile(O('img','previews',`${n}-${k}.webp`));
   console.log(n, k, info.width, info.height);

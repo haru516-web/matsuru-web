@@ -81,7 +81,7 @@ function indexPage() {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.items.map(i => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
   return `<!DOCTYPE html>
 <html lang="ja">
-${head({ root: '', title: t.site.title, description: t.site.description, canonical: '/', extra: `<script>(function(){try{var nv=performance.getEntriesByType('navigation')[0];if(nv&&nv.type==='reload'){history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);addEventListener('load',function(){scrollTo(0,0);setTimeout(function(){scrollTo(0,0)},60)});}}catch(e){}try{var r=false;if(/[?&]splash/.test(location.search)||(!r&&!sessionStorage.getItem('matsuru-splash')))document.documentElement.classList.add('splash-on');}catch(e){}document.documentElement.classList.add('js');})();</script>
+${head({ root: '', title: t.site.title, description: t.site.description, canonical: '/', extra: `<script>(function(){if(new URLSearchParams(location.search).has('splash'))document.documentElement.classList.add('splash-on');document.documentElement.classList.add('js');})();</script>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` })}
 <body class="home">
@@ -100,6 +100,16 @@ ${['m','a','t','s','u','r','u'].map((c, i) => `<img class="s-l s-l${i}" src="img
 </div>
 <button class="splash-skip" type="button">${esc(t.splash.skip)}</button>
 </div>
+
+<dialog id="experience-invite" class="experience-invite" aria-labelledby="experience-invite-title">
+<img src="img/previews/letter-hero.webp" width="640" height="1219" alt="" class="invite-home" decoding="async">
+<div class="invite-copy">
+<h2 id="experience-invite-title">アプリを体験してみる</h2>
+<p>推しの写真、好きな曲、チェキで、あなただけのホーム画面をつくれます。</p>
+<a class="cta is-live" href="experience/">ホーム画面をつくる</a>
+<form method="dialog"><button type="submit" class="invite-close">閉じる</button></form>
+</div>
+</dialog>
 
 ${header('')}
 <main id="main">
@@ -221,7 +231,7 @@ ${footer('../')}
 mkdirSync(P('legal'), { recursive: true });
 mkdirSync(P('experience'), { recursive: true });
 writeFileSync(P('index.html'), indexPage());
-writeFileSync(P('experience', 'index.html'), experiencePage({ head, header, footer, designs: t.designs.items, esc }));
+writeFileSync(P('experience', 'index.html'), experiencePage({ head, header, footer, designs: t.designs.items, modes: t.designs.modes, esc }));
 for (const f of readdirSync(path.join(R, 'legal')).filter(f => f.endsWith('.html'))) writeFileSync(P('legal', f), legalPage(f));
 
 // robots / sitemap
