@@ -35,7 +35,7 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 
 ## 作ったサイト（`public/`）
 
-静的サイトです。`public/` をそのまま Cloudflare Pages に置けます。
+ページは静的サイト（`public/`）で、メール登録の受付だけ Vercel Functions（`api/`）で動きます。公開先は Vercel です。
 
 | 場所 | 内容 |
 |---|---|
@@ -60,5 +60,5 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 2. **App Store の URL**：公開後に `public/js/config.js` の `appStoreUrl` を入れる。フォームが「App Store でダウンロード」ボタンに変わる。
 3. **ドメイン**：`SITE_URL=https://（実際のドメイン） node tools/build-pages.mjs` で、canonical・OGP・`sitemap.xml`・`robots.txt` に反映（今は `https://matsuru.mobby.online`）。
 4. **Google Fonts**：`legal/privacy.html` に追記済み。
-5. **デプロイ**（まだ実行していません）：`WAITLIST.md` の手順（`npx wrangler pages deploy`）。公開お知らせの登録・スプレッドシート連携の設定も同じ手順書。
+5. **デプロイ**（まだ実行していません）：Vercel で公開します。手順は `WAITLIST.md`（公開お知らせの登録・スプレッドシート連携の設定も同じ手順書）。
 6. App Store Connect のサポート／マーケティング／プライバシー URL を、公開後の URL に合わせる（`reference/store-copy/app-store.md`）。

@@ -1,61 +1,31 @@
-# 公開お知らせの登録：設定手順
+# 公開の手順（Vercel）と、お知らせ登録の設定
 
-サイトのフォーム → Cloudflare（Pages Functions → D1）→ Google スプレッドシート（1時間ごと）。
+サイトのフォーム → Vercel（`api/waitlist`）→ Neon のデータベース → Google スプレッドシート（1時間ごと）。
 
-コマンドは、このフォルダ（`D:\matsuru-web`）で実行します。
+公開は、Vercel のアカウントを持っている人が行います。
 
-## 1. Cloudflare
+## 1. Vercel
 
-matsuru で使っている Cloudflare アカウントでログインします。
-
-```powershell
-npx wrangler login
-```
-
-データベースを作り、表示された `database_id` を `wrangler.toml` に貼ります。
-
-```powershell
-npx wrangler d1 create matsuru-waitlist
-```
-
-表を作ります。
-
-```powershell
-npx wrangler d1 execute matsuru-waitlist --remote --file=db/schema.sql
-```
-
-サイトを公開します（初回はプロジェクトを作るか聞かれます。本番ブランチは `main`）。
-
-```powershell
-npx wrangler pages deploy
-```
-
-合言葉を作ります（出力をパスワード管理ツールなどに控えます。リポジトリには書きません）。
+1. Vercel の「Add New → Project」で、GitHub の `haru516-web/matsuru-web` を取り込む。設定は `vercel.json` のとおりで、変更は不要です。
+2. プロジェクトの「Storage」で **Neon**（Postgres）を追加し、このプロジェクトにつなぐ。`DATABASE_URL` が自動で入ります。
+3. Neon の「SQL Editor」で、`db/schema.sql` の中身を一度だけ実行する。
+4. 合言葉を作る（出力はパスワード管理ツールなどに控え、リポジトリには書かない）。
 
 ```powershell
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
 
-合言葉を登録します（聞かれたら貼り付けます）。
+5. プロジェクトの「Settings → Environment Variables」に、`EXPORT_TOKEN` として合言葉を登録する。
+6. 「Deployments」で再デプロイする（環境変数は、次のデプロイから反映されます）。
+7. 公開されたサイトで自分のアドレスを登録し、「登録しました」と出ることを確認する。
 
-```powershell
-npx wrangler pages secret put EXPORT_TOKEN --project-name matsuru
-```
+注意：Vercel の無料プラン（Hobby）は非商用向けです。公開前に料金プランを確認してください。
 
-登録を反映させるため、もう一度公開します。
+## 2. ドメイン
 
-```powershell
-npx wrangler pages deploy
-```
+プロジェクトの「Settings → Domains」で `matsuru.mobby.online` を追加し、画面に表示される CNAME を、`mobby.online` の DNS を管理している画面に足します。
 
-## 2. サブドメイン
-
-順番が大事です（先に CNAME だけ足すと、エラーになります）。
-
-1. Cloudflare の Workers & Pages → `matsuru` → Custom domains で、`matsuru.mobby.online` を追加する。
-2. `mobby.online` の DNS を管理している画面で、CNAME を足す：名前 `matsuru`、値は 1 の画面に表示される `〜.pages.dev`。
-
-別のサブドメインにする場合は、`SITE_URL` を指定してページを作り直してから、公開します。
+別のドメインにする場合は、`SITE_URL` を指定してページを作り直してから、コミットします。
 
 ## 3. スプレッドシート
 
@@ -63,33 +33,35 @@ npx wrangler pages deploy
 2. 「拡張機能」→「Apps Script」を開き、`integrations/sheet-sync.gs` の中身を貼って保存する。
 3. 「プロジェクトの設定」→「スクリプト プロパティ」に2つ追加する。
    - `EXPORT_URL`：`https://matsuru.mobby.online/api/export`
-   - `EXPORT_TOKEN`：1 で作った合言葉
+   - `EXPORT_TOKEN`：1 の手順で作った合言葉
 4. エディタで関数 `installTrigger` を選んで実行し、権限を許可する。
 
 `waitlist` タブは毎回書き直されます。メモは別のタブに書いてください。
 
 ## 運用
 
-**登録の取り消し依頼が来たら**（アドレスは小文字で指定）。シートには次の反映で消えます。
+**登録の取り消し依頼が来たら**、Neon の「SQL Editor」で実行します（アドレスは小文字で指定）。シートには次の反映で消えます。
 
-```powershell
-npx wrangler d1 execute matsuru-waitlist --remote --command "DELETE FROM waitlist WHERE email='someone@example.com'"
+```sql
+DELETE FROM waitlist WHERE email = 'someone@example.com';
 ```
 
 **アプリを公開したら**
 
 1. `public/js/config.js` の `appStoreUrl` を入れて公開する（フォームが App Store ボタンに変わります）。
 2. お知らせメールを送る。配信に別のサービスを使う場合は、先にプライバシーポリシーへ追記する。メールには、運営者名と配信停止の方法を入れる。
-3. 30日以内に、登録情報を削除する（ポリシーに書いた約束です）。D1 を空にすると、シートも次の反映で空になります。スプレッドシートの版の履歴にも残るので、ファイルごと削除してください。
+3. 30日以内に、登録情報を削除する（ポリシーに書いた約束です）。データベースを空にすると、シートも次の反映で空になります。スプレッドシートの版の履歴にも残るので、ファイルごと削除してください。
 
 ## 手元で試す
 
-`.dev.vars` に `EXPORT_TOKEN=（32文字以上の適当な文字列）` を書きます。
+画面の確認は `node tools/serve.mjs` でできます（この方法では、登録は送信できません）。
+
+登録まで試すときは、Vercel のプロジェクトにつないだうえで実行します。本番のデータベースに書き込まないよう、開発用の環境変数を使ってください。
 
 ```powershell
-npx wrangler d1 execute matsuru-waitlist --local --file=db/schema.sql
+npx vercel link
 ```
 
 ```powershell
-npx wrangler pages dev
+npx vercel dev
 ```

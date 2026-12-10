@@ -1,8 +1,0 @@
-name = "matsuru"
-compatibility_date = "2026-01-01"
-pages_build_output_dir = "public"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "matsuru-waitlist"
-database_id = "33f45bd8-2aa2-4d2e-ab10-7295b6124ec0"
