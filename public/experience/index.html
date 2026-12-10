@@ -102,6 +102,7 @@
         <h2 class="editor-title" tabindex="-1">わたしのホームが完成</h2>
         <p class="editor-help">完成したホームを、縦長の画像で保存・共有できます。</p>
       </div>
+      <button type="button" class="exp-button exp-small" id="adjust-open" aria-haspopup="dialog" hidden>写真の位置を調整</button>
       <p id="photo-status" class="editor-status" role="status"></p>
       <div class="editor-actions">
         <a class="exp-remove preview-jump" href="#home-preview">プレビューを見る</a>
@@ -121,6 +122,16 @@
     </figure>
   </div>
 </main>
+<dialog class="adjust-dialog" id="experience-adjust" aria-label="写真の位置を調整">
+  <div class="adjust-stage">
+    <canvas width="1080" height="1920" role="img" aria-label="写真を指で動かす"></canvas>
+  </div>
+  <div class="adjust-bar">
+    <button type="button" class="exp-button exp-small" data-adjust="cancel">やめる</button>
+    <p><span class="adjust-touch">なぞって移動<br>2本指で拡大</span><span class="adjust-mouse">ドラッグで移動<br>ホイールで拡大</span></p>
+    <button type="button" class="exp-button exp-small exp-primary" data-adjust="done">完了</button>
+  </div>
+</dialog>
 <dialog class="experience-dialog" id="experience-export" aria-labelledby="export-title">
   <h2 id="export-title">ホームを共有・保存</h2>
   <p>縦長の画像（1080 × 1920）を保存できます。</p>

@@ -1,5 +1,6 @@
 import { cardFontsReady, drawCard } from './experience-card.js';
 import { fetchMusic } from './experience-music.js';
+import { createAdjuster } from './experience-adjust.js';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
@@ -26,6 +27,7 @@ const dialog = $('#experience-export');
 const exportStatus = $('#export-status');
 const download = $('#export-download');
 const nativeShare = $('#export-share');
+const adjustOpen = $('#adjust-open');
 
 const photos = new Map();
 const state = { theme: themeButtons[0].dataset.theme, layout: layoutButtons[0].dataset.layout, music: null };
@@ -39,6 +41,7 @@ let loadingMusic = false;
 let exportImage;
 let exportUrl;
 let exportAttempt = 0;
+let adjustable = false;
 
 function loadImage(src) {
   return new Promise((resolve, reject) => {
@@ -49,20 +52,37 @@ function loadImage(src) {
   });
 }
 
-function render() {
-  if (!currentDesign) return;
-  const hit = drawCard(canvas, {
+function card() {
+  return {
     ...currentDesign,
     music: state.music,
     name: nameInput.value.trim() || '推し',
     favorite: photos.get('favorite')?.image,
-    cheki: ['0', '1', '2'].map(key => photos.get(key)?.image).filter(Boolean)
-  });
-  musicLink.hidden = !hit;
-  if (hit) {
-    for (const [property, part] of Object.entries(hit)) musicLink.style[property] = part * 100 + '%';
-  }
+    cheki: ['0', '1', '2'].map(key => photos.get(key)?.image).filter(Boolean),
+    focus: new Map([...photos.values()].map(photo => [photo.image, photo.focus]))
+  };
 }
+
+function render() {
+  if (!currentDesign) return;
+  const { link, slots } = drawCard(canvas, card());
+  musicLink.hidden = !link;
+  if (link) {
+    for (const [property, part] of Object.entries(link)) musicLink.style[property] = part * 100 + '%';
+  }
+  adjustable = slots.length > 0;
+  updateControls();
+}
+
+const adjuster = createAdjuster({
+  card,
+  save(changed) {
+    for (const photo of photos.values()) photo.focus = changed.get(photo.image) ?? photo.focus;
+    render();
+    photoStatus.textContent = '写真の位置を保存しました';
+  }
+});
+adjustOpen.addEventListener('click', () => adjuster.open());
 
 function cached(cache, key, load) {
   if (!cache.has(key)) cache.set(key, load().catch(error => {
@@ -130,6 +150,8 @@ function updateControls() {
   next.textContent = currentStep === 3 ? '完成を見る' : '次へ';
   share.hidden = currentStep !== 4;
   share.disabled = loadingMusic || loadingPhotos || !currentDesign;
+  adjustOpen.hidden = currentStep === 2 || !adjustable || !currentDesign; // 好きな曲のステップでは出さない
+  adjustOpen.disabled = loadingMusic || loadingPhotos;
 }
 
 function showStep(step) {

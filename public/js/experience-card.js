@@ -37,6 +37,19 @@ function fit(ctx, image, x, y, w, h, cover) {
   ctx.drawImage(image, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih);
 }
 
+// 写真の位置と拡大。x・y は写真の中の点（0〜1）で、その点が枠の中央に来る（アプリの photoFocus と同じ）
+export const CENTER = { x: 0.5, y: 0.5, z: 1 };
+
+// 枠の端が空かないようにした、写真の左端（上端）の位置
+export const offset = (point, image, frame) => Math.min(0, Math.max(frame - image, frame / 2 - point * image));
+
+function focused(ctx, image, x, y, w, h, focus) {
+  const ratio = Math.max(w / image.width, h / image.height) * focus.z;
+  const iw = image.width * ratio;
+  const ih = image.height * ratio;
+  ctx.drawImage(image, x + offset(focus.x, iw, w), y + offset(focus.y, ih, h), iw, ih);
+}
+
 function setFont(ctx, size, font, text) {
   const latin = /^[\x20-\x7e•–—·♪★]*$/.test(text);
   const condensed = font === 'heavy' || font === 'bold';
@@ -70,14 +83,14 @@ function symbol(ctx, kind, x, y, size, color) {
   ctx.restore();
 }
 
-function photo(ctx, image, x, y, w, h, radius, color, shape, icon = 'heart', empty = '') {
+function photo(ctx, image, x, y, w, h, radius, color, shape, icon = 'heart', empty = '', focus = CENTER) {
   ctx.save();
   if (shape) ctx.clip(shape);
   else {
     rounded(ctx, x, y, w, h, radius);
     ctx.clip();
   }
-  if (image) fit(ctx, image, x, y, w, h, true);
+  if (image) focused(ctx, image, x, y, w, h, focus);
   else {
     ctx.fillStyle = 'rgba(128,122,140,0.22)';
     ctx.fillRect(x, y, w, h);
@@ -161,7 +174,9 @@ function drawHeader(ctx, chrome, mark, favorite, name) {
   ctx.restore();
 }
 
-export function drawCard(canvas, { design, assets, favorite, cheki, music, name }) {
+// focus は写真ごとの位置の指定（画像 → { x, y, z }）。
+// slots には位置を調整できる枠を、描いた順に返す。matrix は枠の座標を canvas の画素に移す。
+export function drawCard(canvas, { design, assets, favorite, cheki, music, name, focus }) {
   const ctx = canvas.getContext('2d');
   ctx.setTransform(canvas.width / WIDTH, 0, 0, canvas.height / HEIGHT, 0, 0);
   ctx.fillStyle = design.bg;
@@ -182,6 +197,13 @@ export function drawCard(canvas, { design, assets, favorite, cheki, music, name 
   const values = { name, chekiCount: cheki.length + '枚', artist: music?.artist ?? '', service: music?.service ?? '', songTitle: music?.title ?? '' };
   const resolveText = value => String(value ?? '').replace(/\{(\w+)\}/g, (token, key) => values[key] ?? token);
   let link;
+  const slots = [];
+
+  // 写真を置いて、その枠を覚える。main は主役（お気に入り）の枠
+  function slot(image, x, y, w, h, radius, color, shape, icon, empty, main) {
+    if (image) slots.push({ image, x, y, w, h, main, matrix: ctx.getTransform() });
+    photo(ctx, image, x, y, w, h, radius, color, shape, icon, empty, focus?.get(image));
+  }
 
   function chekiFrame(p) {
     const x = p.x * SX, y = cy(p.y), w = p.w * SX, h = p.h * sy;
@@ -190,7 +212,7 @@ export function drawCard(canvas, { design, assets, favorite, cheki, music, name 
     rotated(ctx, x, y, w, h, p.rotate);
     const fx = x + w * win.x, fy = y + h * win.y, fw = w * win.w, fh = h * win.h;
     rounded(ctx, fx - .7, fy - .7, fw + 1.4, fh + 1.4, 0, '#D8D5D2');
-    photo(ctx, p.image, fx, fy, fw, fh, 0, '#77727A', null, 'camera');
+    slot(p.image, fx, fy, fw, fh, 0, '#77727A', null, 'camera', '', false);
     ctx.drawImage(assets[p.frame], x, y, w, h);
     ctx.restore();
   }
@@ -230,7 +252,7 @@ export function drawCard(canvas, { design, assets, favorite, cheki, music, name 
           shape = new Path2D();
           shape.addPath(new Path2D(p.path), new DOMMatrix([SX, 0, 0, sy, x, y]));
         }
-        photo(ctx, favorite, x, y, w, h, (p.radius ?? 0) * s, p.tone ?? '#8A8590', shape, 'heart', p.empty);
+        slot(favorite, x, y, w, h, (p.radius ?? 0) * s, p.tone ?? '#8A8590', shape, 'heart', p.empty, true);
         break;
       }
       case 'Cheki':
@@ -342,5 +364,8 @@ export function drawCard(canvas, { design, assets, favorite, cheki, music, name 
   }
 
   draw(scene);
-  return link && { left: link.x / WIDTH, top: link.y / HEIGHT, width: link.w / WIDTH, height: link.h / HEIGHT };
+  return {
+    link: link && { left: link.x / WIDTH, top: link.y / HEIGHT, width: link.w / WIDTH, height: link.h / HEIGHT },
+    slots
+  };
 }
