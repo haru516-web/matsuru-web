@@ -70,15 +70,21 @@ main { display: block; }
 .cta-experience:hover { border-color: var(--accent); }
 .cta-experience span { display: inline; }
 .experience-invite {
+  color-scheme: light;
+  --bg: #fffaf8; --ink: #302632; --sub: #605260; --line: #dfd2df;
+  --btn-bg: #292521; --btn-ink: #fbfaf8; --accent: #9b5b73;
   width: min(calc(100% - 32px), 790px); max-width: none; max-height: calc(100% - 32px);
   padding: clamp(24px, 4vw, 46px); border: 1px solid var(--line); border-radius: 28px;
-  color: var(--ink); background: var(--bg); box-shadow: 0 22px 70px #16111959;
+  color: var(--ink); background: var(--bg); box-shadow: 0 22px 70px #58445b34;
 }
 .experience-invite[open] {
   display: grid; grid-template-columns: minmax(140px, .53fr) minmax(0, 1fr);
   gap: clamp(22px, 5vw, 54px); align-items: center;
 }
-.experience-invite::backdrop { background: #19121c9e; }
+.experience-invite::backdrop {
+  background: rgb(239 229 244 / 64%);
+  backdrop-filter: blur(4px);
+}
 html:has(.experience-invite[open]) { overflow: hidden; }
 .invite-home { width: 100%; border: 1px solid var(--line); border-radius: 16px; }
 .invite-copy h2 { margin: 0 0 14px; font: 600 clamp(25px, 4.6vw, 36px)/1.4 var(--serif-ja); }
