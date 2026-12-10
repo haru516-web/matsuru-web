@@ -82,8 +82,8 @@ main { display: block; }
   gap: clamp(22px, 5vw, 54px); align-items: center;
 }
 .experience-invite::backdrop {
-  background: rgb(239 229 244 / 64%);
-  backdrop-filter: blur(4px);
+  background: rgb(239 229 244 / 44%);
+  backdrop-filter: blur(2px);
 }
 html:has(.experience-invite[open]) { overflow: hidden; }
 .invite-home { width: 100%; border: 1px solid var(--line); border-radius: 16px; }
