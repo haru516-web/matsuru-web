@@ -47,6 +47,9 @@ matsuru（iPhone アプリ）の公式サイトを作るための作業フォル
 
 作り直し：`cd tools && npm install && npm run images`、そのあと `node tools/build-pages.mjs`。
 確認：`node tools/serve.mjs` → http://localhost:4173（`?splash` を付けるとスプラッシュを強制表示）。
+
+ホーム画面体験は `/experience/` です。写真はブラウザ内で処理し、曲名とジャケットは音楽サービスの公開APIから直接取得します。画像共有には、HTTPS または localhost で開き、端末の共有機能に対応したブラウザを使います。
+
 **規約を直すときは `legal/` の原本を直して `build-pages.mjs` を実行**（`public/legal/` を直接直さない）。
 
 ## 公開前にやること

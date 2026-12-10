@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { experiencePage } from './experience-page.mjs';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p) => path.join(R, 'public', ...p);
 const SITE_URL = process.env.SITE_URL || 'https://matsuru.mobby.online'; // 公開先のドメイン
@@ -44,7 +45,7 @@ const mark = root => `<img class="mark" src="${root}img/brand/mark.webp" width="
 const header = root => `<div class="progress" aria-hidden="true"><i></i></div>
 <header class="site-header">
 <a class="brand" href="${root}index.html" aria-label="matsuru トップ">${mark(root)}<span class="brand-word">matsuru</span></a>
-<nav class="site-nav" aria-label="${esc(t.site.menuLabel)}">${t.nav.map(n => `<a href="${root}index.html${n.href}">${esc(n.label)}</a>`).join('')}</nav>
+<nav class="site-nav" aria-label="${esc(t.site.menuLabel)}">${t.nav.map(n => `<a href="${root}${n.href.startsWith('#') ? 'index.html' : ''}${n.href}">${esc(n.label)}</a>`).join('')}</nav>
 </header>`;
 const footer = root => `<footer class="site-footer">
 <div class="footer-inner">
@@ -108,7 +109,7 @@ ${header('')}
 <p class="eyebrow">${esc(t.hero.eyebrow)}</p>
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">${esc(t.hero.lead)}</p>
-<div class="hero-cta">${cta('wl-hero')}</div>
+<div class="hero-cta"><a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>${cta('wl-hero')}</div>
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
 </div>
 <div class="hero-visual" data-tilt-root>
@@ -216,11 +217,13 @@ ${footer('../')}
 }
 
 mkdirSync(P('legal'), { recursive: true });
+mkdirSync(P('experience'), { recursive: true });
 writeFileSync(P('index.html'), indexPage());
+writeFileSync(P('experience', 'index.html'), experiencePage({ head, header, footer, designs: t.designs.items, esc }));
 for (const f of readdirSync(path.join(R, 'legal')).filter(f => f.endsWith('.html'))) writeFileSync(P('legal', f), legalPage(f));
 
 // robots / sitemap
 writeFileSync(P('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-const urls = ['/', '/legal/terms.html', '/legal/privacy.html', '/legal/tokushoho.html', '/legal/support.html'];
+const urls = ['/', '/experience/', '/legal/terms.html', '/legal/privacy.html', '/legal/tokushoho.html', '/legal/support.html'];
 writeFileSync(P('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages ok');

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ホーム画面をつくる | matsuru</title>
+<meta name="description" content="お気に入りの写真、曲、チェキを飾って、matsuruのホーム画面づくりを体験。完成したホームは画像で保存・共有できます。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://matsuru.mobby.online/experience/">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="matsuru">
+<meta property="og:title" content="ホーム画面をつくる | matsuru">
+<meta property="og:description" content="お気に入りの写真、曲、チェキを飾って、matsuruのホーム画面づくりを体験。完成したホームは画像で保存・共有できます。">
+<meta property="og:url" content="https://matsuru.mobby.online/experience/">
+<meta property="og:image" content="https://matsuru.mobby.online/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="matsuru — 推しを、祀る。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Shippori+Mincho:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/experience.css">
+</head>
+<body class="experience">
+<a class="skip" href="#main">本文へ移動</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<header class="site-header">
+<a class="brand" href="../index.html" aria-label="matsuru トップ"><img class="mark" src="../img/brand/mark.webp" width="240" height="116" alt=""><span class="brand-word">matsuru</span></a>
+<nav class="site-nav" aria-label="メニュー"><a href="../index.html#value">できること</a><a href="../index.html#designs">デザイン</a><a href="../experience/">ホーム体験</a><a href="../index.html#safe">安心</a><a href="../index.html#faq">よくある質問</a></nav>
+</header>
+<main id="main" class="experience-main">
+  <div class="experience-intro">
+    <h1>ホーム画面をつくる</h1>
+    <p>推しの写真と、好きな曲と思い出を。<br>あなただけのホームを飾ってみよう。</p>
+  </div>
+  <noscript><p>ホーム画面づくりにはJavaScriptが必要です。</p></noscript>
+  <div class="experience-workspace" hidden>
+    <nav class="experience-steps" aria-label="ホームを作る手順">
+      <ol><li><button type="button" data-step="0" aria-current="step"><span aria-hidden="true">1</span>デザイン</button></li><li><button type="button" data-step="1" ><span aria-hidden="true">2</span>推しの写真</button></li><li><button type="button" data-step="2" ><span aria-hidden="true">3</span>好きな曲</button></li><li><button type="button" data-step="3" ><span aria-hidden="true">4</span>チェキ</button></li></ol>
+    </nav>
+    <section class="experience-editor" aria-label="ホーム画面の編集">
+      <div data-panel="0">
+        <h2 class="editor-title" tabindex="-1">ホームのデザインを選ぶ</h2>
+        <div class="theme-options" role="group" aria-label="デザイン">
+          <button type="button" data-theme="gothic" aria-pressed="true"><span class="theme-swatch" style="--sample:url('../img/experience/gothic.webp')" aria-hidden="true"></span><span>月夜</span></button><button type="button" data-theme="street" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/street.webp')" aria-hidden="true"></span><span>ストリート</span></button><button type="button" data-theme="ruby" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/ruby.webp')" aria-hidden="true"></span><span>ルビー</span></button><button type="button" data-theme="scrapbook" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/scrapbook.webp')" aria-hidden="true"></span><span>手帳</span></button><button type="button" data-theme="bloom" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/bloom.webp')" aria-hidden="true"></span><span>花とレース</span></button><button type="button" data-theme="graffiti" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/graffiti.webp')" aria-hidden="true"></span><span>グラフィティ</span></button><button type="button" data-theme="concrete" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/concrete.webp')" aria-hidden="true"></span><span>コンクリート</span></button><button type="button" data-theme="letter" aria-pressed="false"><span class="theme-swatch" style="--sample:url('../img/experience/letter.webp')" aria-hidden="true"></span><span>エアメール</span></button>
+        </div>
+      </div>
+      <div data-panel="1" hidden>
+        <h2 class="editor-title" tabindex="-1">一番お気に入りの写真を飾る</h2>
+        <p class="editor-help">ホームのいちばん大きな枠に飾る、推しの写真を1枚選んでください。</p>
+        <div class="upload-row" data-photo="favorite">
+  <img class="upload-thumb" alt="" hidden>
+  <div class="upload-copy"><strong>お気に入りの写真</strong><span data-filename>未追加</span></div>
+  <input type="file" id="photo-favorite" class="exp-file" accept="image/*" aria-label="お気に入りの写真を選ぶ" >
+  <label for="photo-favorite" class="exp-button exp-small" data-upload-label>選ぶ</label>
+  <button type="button" class="exp-remove" aria-label="お気に入りの写真を削除" hidden>削除</button>
+</div>
+      </div>
+      <div data-panel="2" hidden>
+        <h2 class="editor-title" tabindex="-1">好きな曲を飾る</h2>
+        <p class="editor-help">Spotify または Apple Music で曲のリンクをコピーして貼り付けると、ジャケットが表示されます。</p>
+        <form id="experience-music">
+          <label for="music-url">曲・アルバムのリンク</label>
+          <div class="music-fields"><input id="music-url" type="text" inputmode="url" maxlength="2000" autocomplete="off" spellcheck="false" placeholder="https://…" required><button class="exp-button exp-small" type="submit">追加</button></div>
+        </form>
+        <p class="editor-status" id="music-status" role="status"></p>
+        <button type="button" id="remove-music" class="exp-remove" hidden>曲を削除</button>
+      </div>
+      <div data-panel="3" hidden>
+        <h2 class="editor-title" tabindex="-1">思い出をチェキにする</h2>
+        <p class="editor-help">写真を3枚まで飾れます。「チェキ 1」からまとめて選ぶこともできます。</p>
+        <div class="cheki-uploads"><div class="upload-row" data-photo="0">
+  <img class="upload-thumb" alt="" hidden>
+  <div class="upload-copy"><strong>チェキ 1</strong><span data-filename>未追加</span></div>
+  <input type="file" id="photo-0" class="exp-file" accept="image/*" aria-label="チェキ 1を選ぶ" multiple>
+  <label for="photo-0" class="exp-button exp-small" data-upload-label>選ぶ</label>
+  <button type="button" class="exp-remove" aria-label="チェキ 1を削除" hidden>削除</button>
+</div><div class="upload-row" data-photo="1">
+  <img class="upload-thumb" alt="" hidden>
+  <div class="upload-copy"><strong>チェキ 2</strong><span data-filename>未追加</span></div>
+  <input type="file" id="photo-1" class="exp-file" accept="image/*" aria-label="チェキ 2を選ぶ" >
+  <label for="photo-1" class="exp-button exp-small" data-upload-label>選ぶ</label>
+  <button type="button" class="exp-remove" aria-label="チェキ 2を削除" hidden>削除</button>
+</div><div class="upload-row" data-photo="2">
+  <img class="upload-thumb" alt="" hidden>
+  <div class="upload-copy"><strong>チェキ 3</strong><span data-filename>未追加</span></div>
+  <input type="file" id="photo-2" class="exp-file" accept="image/*" aria-label="チェキ 3を選ぶ" >
+  <label for="photo-2" class="exp-button exp-small" data-upload-label>選ぶ</label>
+  <button type="button" class="exp-remove" aria-label="チェキ 3を削除" hidden>削除</button>
+</div></div>
+      </div>
+      <div data-panel="4" hidden>
+        <h2 class="editor-title" tabindex="-1">わたしのホームが完成</h2>
+        <p class="editor-help">完成したホームを、縦長の画像で保存・共有できます。</p>
+      </div>
+      <p id="photo-status" class="editor-status" role="status"></p>
+      <div class="editor-actions">
+        <a class="exp-remove preview-jump" href="#home-preview">プレビューを見る</a>
+        <button type="button" class="exp-button" id="experience-back" hidden>戻る</button>
+        <button type="button" class="exp-button exp-primary" id="experience-next">次へ</button>
+        <button type="button" class="exp-button exp-primary" id="experience-share" hidden>共有・保存</button>
+      </div>
+      <p class="experience-privacy">選んだ写真はブラウザ内で処理します。ページを閉じる前に完成画像を保存してください。</p>
+    </section>
+    <figure class="experience-preview" id="home-preview" tabindex="-1">
+      <figcaption>ホーム画面のプレビュー</figcaption>
+      <div class="preview-frame">
+        <canvas id="experience-card" width="1080" height="1920" aria-label="選んだデザインで写真、曲、チェキを飾ったホーム画面"></canvas>
+        <a id="preview-music-link" hidden target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </figure>
+  </div>
+</main>
+<dialog class="experience-dialog" id="experience-export" aria-labelledby="export-title">
+  <h2 id="export-title">ホームを共有・保存</h2>
+  <p>縦長の画像（1080 × 1920）を保存できます。</p>
+  <p id="export-status" class="editor-status" role="status"></p>
+  <div class="export-actions">
+    <a class="exp-button exp-primary" id="export-download" download="matsuru-home.png" hidden>画像を保存</a>
+    <button class="exp-button" type="button" id="export-share" hidden>画像を共有</button>
+  </div>
+  <form method="dialog"><button class="exp-remove">閉じる</button></form>
+</dialog>
+<footer class="site-footer">
+<div class="footer-inner">
+<a class="brand brand-small" href="../index.html"><img class="mark" src="../img/brand/mark.webp" width="240" height="116" alt=""><span class="brand-word">matsuru</span></a>
+<p class="footer-tag">推しを、祀る。</p>
+<nav class="footer-links" aria-label="規約とサポート"><a href="../legal/terms.html">利用規約</a><a href="../legal/privacy.html">プライバシーポリシー</a><a href="../legal/tokushoho.html">特定商取引法に基づく表記</a><a href="../legal/support.html">サポート・お問い合わせ</a></nav>
+<nav class="footer-links" aria-label="公式SNS"><a href="https://www.instagram.com/matsuru_mobby/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/matsuru_mobby" target="_blank" rel="noopener">X</a></nav>
+<p class="footer-note">matsuru は、特定のアーティスト・団体・サービスとは関係のない、非公式のアプリです。<br>App Store は Apple Inc. のサービスマークです。</p>
+<p class="footer-note">運営：長谷川 峻平（屋号：モビー）　© matsuru</p>
+</div>
+</footer>
+<script type="module" src="../js/experience.js"></script>
+</body>
+</html>

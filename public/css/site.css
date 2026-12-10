@@ -63,6 +63,9 @@ main { display: block; }
 .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 34px; border-radius: 999px; background: var(--btn-bg); color: var(--btn-ink); font: 500 16px/1 var(--serif-ja); letter-spacing: .1em; text-decoration: none; box-shadow: 0 14px 30px -16px rgba(41,37,33,.6); transition: transform .2s ease; }
 .cta[aria-disabled="true"] { background: transparent; color: var(--ink); border: 1px solid var(--ink); box-shadow: none; cursor: default; }
 .cta.is-live:hover { transform: translateY(-2px); }
+.cta-experience { gap: 12px; color: var(--ink); background: var(--glass); border: 1px solid var(--line); box-shadow: none; }
+.cta-experience:hover { border-color: var(--accent); }
+.cta-experience span { display: inline; }
 .cta-note { margin: 0; font-size: 13px; color: var(--sub); }
 .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 440px; }
 .hero-visual .phone { position: absolute; }
