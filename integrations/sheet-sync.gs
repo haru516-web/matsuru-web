@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 // 公開お知らせの登録一覧を、このスプレッドシートの「waitlist」タブに反映する（Google Apps Script）。
 // 使い方は WAITLIST.md。合言葉はここに書かず、「スクリプト プロパティ」に入れる。
 
