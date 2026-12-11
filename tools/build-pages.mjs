@@ -60,7 +60,8 @@ const footer = root => `<footer class="site-footer">
 
 // 公開前はメール登録フォーム。config.js に appStoreUrl を入れると、App Store ボタンに切り替わる。
 const cta = id => `<a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">${esc(t.cta.live)}</span></a>
-<form class="waitlist" data-waitlist method="post" action="api/waitlist">
+<form class="waitlist glass" data-waitlist method="post" action="api/waitlist">
+<p class="wl-badge">${esc(t.waitlist.badge)}</p>
 <label class="wl-title" for="${id}">${esc(t.waitlist.title)}</label>
 <div class="wl-row"><input id="${id}" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="${esc(t.waitlist.label)}"><button class="cta is-live" type="submit">${esc(t.waitlist.button)}</button></div>
 <input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -100,16 +101,6 @@ ${['m','a','t','s','u','r','u'].map((c, i) => `<img class="s-l s-l${i}" src="img
 </div>
 <button class="splash-skip" type="button">${esc(t.splash.skip)}</button>
 </div>
-
-<dialog id="experience-invite" class="experience-invite" aria-labelledby="experience-invite-title">
-<img src="img/previews/letter-hero.webp" width="640" height="1219" alt="" class="invite-home" decoding="async">
-<div class="invite-copy">
-<h2 id="experience-invite-title">アプリを体験してみる</h2>
-<p>推しの写真、好きな曲、チェキで、あなただけのホーム画面をつくれます。</p>
-<a class="cta is-live" href="experience/">ホーム画面をつくる</a>
-<form method="dialog"><button type="submit" class="invite-close">閉じる</button></form>
-</div>
-</dialog>
 
 ${header('')}
 <main id="main">
@@ -169,7 +160,6 @@ ${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${
 
 <section class="section safe" id="${t.safe.id}" aria-labelledby="safe-title">
 <div class="home-actions" id="home-actions">
-<a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>
 ${cta('wl-email')}
 </div>
 <div class="section-head reveal"><p class="eyebrow">${esc(t.safe.eyebrow)}</p><h2 id="safe-title">${esc(t.safe.title)}</h2></div>
@@ -236,6 +226,6 @@ for (const f of readdirSync(path.join(R, 'legal')).filter(f => f.endsWith('.html
 
 // robots / sitemap
 writeFileSync(P('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-const urls = ['/', '/experience/', '/legal/terms.html', '/legal/privacy.html', '/legal/tokushoho.html', '/legal/support.html'];
+const urls = ['/', '/legal/terms.html', '/legal/privacy.html', '/legal/tokushoho.html', '/legal/support.html'];
 writeFileSync(P('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log('pages ok');

@@ -44,20 +44,10 @@
 <button class="splash-skip" type="button">スキップ</button>
 </div>
 
-<dialog id="experience-invite" class="experience-invite" aria-labelledby="experience-invite-title">
-<img src="img/previews/letter-hero.webp" width="640" height="1219" alt="" class="invite-home" decoding="async">
-<div class="invite-copy">
-<h2 id="experience-invite-title">アプリを体験してみる</h2>
-<p>推しの写真、好きな曲、チェキで、あなただけのホーム画面をつくれます。</p>
-<a class="cta is-live" href="experience/">ホーム画面をつくる</a>
-<form method="dialog"><button type="submit" class="invite-close">閉じる</button></form>
-</div>
-</dialog>
-
 <div class="progress" aria-hidden="true"><i></i></div>
 <header class="site-header">
 <a class="brand" href="index.html" aria-label="matsuru トップ"><img class="mark" src="img/brand/mark.webp" width="240" height="116" alt=""><span class="brand-word">matsuru</span></a>
-<nav class="site-nav" aria-label="メニュー"><a href="index.html#value">できること</a><a href="index.html#designs">デザイン</a><a href="experience/">ホーム体験</a><a href="index.html#safe">安心</a><a href="index.html#faq">よくある質問</a></nav>
+<nav class="site-nav" aria-label="メニュー"><a href="index.html#value">できること</a><a href="index.html#designs">デザイン</a><a href="index.html#safe">安心</a><a href="index.html#faq">よくある質問</a></nav>
 </header>
 <main id="main">
 
@@ -118,13 +108,13 @@
 
 <section class="section safe" id="safe" aria-labelledby="safe-title">
 <div class="home-actions" id="home-actions">
-<a class="cta cta-experience" href="experience/">ホーム画面をつくる <span aria-hidden="true">↗</span></a>
 <a class="cta is-live" data-cta hidden rel="noopener"><span class="cta-label">App Store でダウンロード</span></a>
-<form class="waitlist" data-waitlist method="post" action="api/waitlist">
-<label class="wl-title" for="wl-email">公開したら、メールでお知らせします。</label>
+<form class="waitlist glass" data-waitlist method="post" action="api/waitlist">
+<p class="wl-badge">App Store 公開準備中</p>
+<label class="wl-title" for="wl-email">まだダウンロードできません。公開したら、メールでお知らせします。</label>
 <div class="wl-row"><input id="wl-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="メールアドレス"><button class="cta is-live" type="submit">登録する</button></div>
 <input class="wl-trap" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="cta-note">App Store で公開予定です。登録したアドレスは、公開のお知らせだけに使います。<br>登録すると、次の内容に同意したことになります：<a href="legal/privacy.html#waitlist">メールアドレスの取り扱い</a></p>
+<p class="cta-note">登録したアドレスは、公開のお知らせだけに使います。<br>登録すると、次の内容に同意したことになります：<a href="legal/privacy.html#waitlist">メールアドレスの取り扱い</a></p>
 <p class="wl-status" role="status"></p>
 </form>
 </div>
