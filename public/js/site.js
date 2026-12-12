@@ -153,7 +153,7 @@
     var sticky = sc.querySelector('.showcase-sticky'), info = sc.querySelector('.showcase-info'), stage = sc.querySelector('.showcase-stage');
     var phones = sc.querySelectorAll('.sc-phone'), chips = sc.querySelectorAll('[data-go]'), n = phones.length, cur = -1, visible = false;
     var mode = 'idle'; // idle → fast（最初の高速）→ slow（触れた後。ゆっくり自動）→ manual（自分で操作）
-    var names = [], enList = ['Gothic','Street','Ruby','Scrapbook','Bloom','Graffiti','Concrete','Letter'];
+    var names = [], toggle = sc.querySelector('.toggle');
     var patterns = ['p-ring', 'p-fan', 'p-flip', 'p-stack', 'p-cover'], pi = 0, steps = 0;
     sc.querySelectorAll('.sc-phone img').forEach(function (im) { names.push(im.alt.replace('のホーム画面の見本', '')); });
     function setPattern(p) { patterns.forEach(function (x) { stage.classList.remove(x); }); stage.classList.add(p); }
@@ -167,7 +167,8 @@
       setTimeout(function () {
         info.querySelector('[data-sc-no]').textContent = ('0' + (i + 1)).slice(-2);
         info.querySelector('[data-sc-name]').textContent = names[i];
-        info.querySelector('[data-sc-en]').textContent = enList[i];
+        info.querySelector('[data-sc-en]').textContent = phones[i].getAttribute('data-en');
+        toggle.style.visibility = phones[i].hasAttribute('data-single') ? 'hidden' : ''; // 並べ方が1つのデザイン
         info.classList.remove('fade');
       }, mode === 'fast' ? 60 : 150);
     }
@@ -188,7 +189,7 @@
     addEventListener('pointerup', function (e) {
       if (x0 === null) return; var d = e.clientX - x0; x0 = null;
       if (Math.abs(d) > 40) { user(cur + (d < 0 ? 1 : -1)); window.matsuruHaptic && window.matsuruHaptic(10); }
-      else if (!wasFast && e.target.closest && e.target.closest('.sc-phone.on')) { var bs = sc.querySelectorAll('.toggle button'); var nb = bs[0].getAttribute('aria-pressed') === 'true' ? bs[1] : bs[0]; nb.click(); window.matsuruHaptic && window.matsuruHaptic(8); }
+      else if (!wasFast && e.target.closest && e.target.closest('.sc-phone.on:not([data-single])')) { var bs = sc.querySelectorAll('.toggle button'); var nb = bs[0].getAttribute('aria-pressed') === 'true' ? bs[1] : bs[0]; nb.click(); window.matsuruHaptic && window.matsuruHaptic(8); }
       wasFast = false;
     });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
