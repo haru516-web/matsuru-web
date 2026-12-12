@@ -10,7 +10,7 @@ for (const n of names) for (const k of ['hero','grid']) {
   const info = await sharp(A('home-previews', `${n}-${k}.webp`)).resize({ width: 640 }).webp({ quality: 82 }).toFile(O('img','previews',`${n}-${k}.webp`));
   console.log(n, k, info.width, info.height);
 }
-for (const n of ['gallery-dark', 'gallery-light', 'magazine', 'glass', 'neon', 'train']) await sharp(A('home-previews', `${n}.webp`)).resize({ width: 640 }).webp({ quality: 82 }).toFile(O('img','previews',`${n}.webp`));
+for (const n of ['gallery-dark', 'gallery-light']) await sharp(A('home-previews', `${n}.webp`)).resize({ width: 640 }).webp({ quality: 82 }).toFile(O('img','previews',`${n}.webp`));
 async function trimmed(src, dst, w) {
   const buf = await sharp(src).trim({ threshold: 25 }).resize({ width: w }).webp({ quality: 90 }).toBuffer({ resolveWithObject: true });
   await sharp(buf.data).toFile(dst); console.log(path.basename(dst), buf.info.width, buf.info.height);
