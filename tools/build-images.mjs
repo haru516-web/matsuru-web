@@ -24,12 +24,12 @@ await sharp(A('app-icon','icon.png')).resize(180,180).flatten({ background: '#ff
 // OGP 1200x630
 const W = 1200, H = 630;
 const bgSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf8f5"/><stop offset="1" stop-color="#ece9e4"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/></svg>`;
-const logo = await sharp(O('img','brand','logo-stacked.webp')).resize({ height: 400 }).png().toBuffer();
-const layers = [{ input: logo, left: 100, top: 115, blend: 'multiply' }];
-const order = [['gothic', 440, 0], ['letter', 470, 0], ['bloom', 520, 0]];
-let x = 560;
+const logo = await sharp(O('img','brand','logo-stacked.webp')).resize({ width: 370 }).png().toBuffer({ resolveWithObject: true });
+const layers = [{ input: logo.data, left: 55, top: Math.round((H - logo.info.height) / 2), blend: 'multiply' }];
+const order = [['gallery-dark', 440, 0], ['gothic-hero', 470, 0], ['bloom-hero', 520, 0]];
+let x = 480;
 for (const [n, h] of order.map(o => [o[0], o[1]])) {
-  const p = await sharp(O('img','previews',`${n}-hero.webp`)).resize({ height: h }).png().toBuffer({ resolveWithObject: true });
+  const p = await sharp(O('img','previews',`${n}.webp`)).resize({ height: h }).png().toBuffer({ resolveWithObject: true });
   const w = p.info.width;
   const mask = Buffer.from(`<svg width="${w}" height="${h}"><rect width="${w}" height="${h}" rx="26" fill="#fff"/></svg>`);
   const rounded = await sharp(p.data).composite([{ input: mask, blend: 'dest-in' }]).png().toBuffer();
