@@ -3,7 +3,6 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { experiencePage } from './experience-page.mjs';
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p) => path.join(R, 'public', ...p);
 const SITE_URL = process.env.SITE_URL || 'https://matsuru.mobby.online'; // 公開先のドメイン
@@ -229,9 +228,7 @@ ${footer('../')}
 }
 
 mkdirSync(P('legal'), { recursive: true });
-mkdirSync(P('experience'), { recursive: true });
 writeFileSync(P('index.html'), indexPage());
-writeFileSync(P('experience', 'index.html'), experiencePage({ head, header, footer, designs: t.designs.items, modes: t.designs.modes, esc }));
 for (const f of readdirSync(path.join(R, 'legal')).filter(f => f.endsWith('.html'))) writeFileSync(P('legal', f), legalPage(f));
 
 // robots / sitemap
