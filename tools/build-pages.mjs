@@ -111,6 +111,7 @@ ${header('')}
 <h1 id="hero-title" class="hero-title"><span class="ln"><span>推しを、</span></span><span class="ln"><span>祀る。</span></span></h1>
 <p class="hero-lead">${esc(t.hero.lead)}</p>
 <ul class="hero-chips" aria-label="できること"><li class="glass"><i></i>ホームに追加</li><li class="glass"><b>9:16</b>カードで共有</li><li class="glass"><i></i>推して何日目</li></ul>
+<p class="ai-note">${esc(t.aiNote)}</p>
 </div>
 <div class="hero-visual" data-tilt-root>
 <div class="rays" aria-hidden="true"></div>
@@ -118,7 +119,7 @@ ${header('')}
 <div class="orbit orbit-1" aria-hidden="true"></div><div class="orbit orbit-2" aria-hidden="true"></div>
 
 ${phone('img/previews/letter-hero.webp', t.hero.phoneAlt, 'phone-back', false)}
-${phone('img/previews/gothic-hero.webp', t.hero.phoneAlt, 'phone-front', false)}
+${phone('img/previews/gallery-dark.webp', t.hero.phoneAlt, 'phone-front is-shot', false, 640, 1387)}
 </div>
 </section>
 
@@ -138,6 +139,14 @@ ${v.items.map(i => `<li class="value reveal glass" data-glare style="--i:${v.ite
 </ol>
 </section>
 
+<section class="section gallery" id="${t.gallery.id}" aria-labelledby="gallery-title">
+<div class="section-head reveal"><p class="eyebrow">${esc(t.gallery.eyebrow)}</p><h2 id="gallery-title">${esc(t.gallery.title)}</h2><p class="section-lead">${esc(t.gallery.lead)}</p></div>
+<div class="gallery-shots">
+${t.gallery.items.map(i => `<figure class="reveal">${phone(`img/previews/${i.key}.webp`, i.name + d.altSuffix, 'is-shot', true, 640, 1387)}<figcaption>${esc(i.name)}</figcaption></figure>`).join('\n')}
+</div>
+<p class="ai-note reveal">${esc(t.aiNote)}</p>
+</section>
+
 <section class="showcase" id="${d.id}" aria-labelledby="designs-title" style="--n:${d.items.length}">
 <div class="showcase-track">
 <div class="showcase-sticky">
@@ -155,6 +164,7 @@ ${d.items.map((i, k) => `<div class="sc-phone${k === 0 ? ' on' : ''}" data-i="${
 </div>
 </div>
 </div>
+<p class="ai-note reveal">${esc(t.aiNote)}</p>
 <p class="plan reveal glass">${esc(d.plan)}</p>
 </section>
 
